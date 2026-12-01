@@ -12,16 +12,16 @@
     {
       "id": "nature-skills",
       "path": "p/801a4087",
-      "version": "0.1.20",
-      "upstreamCommit": "efcd39d975ef7db817c9513e91ea83f6556739eb",
-      "artifactHash": "98446b8845ebc88948fdabb6015aa421410611a8ffb3e4c3237c024e4c402af2"
+      "version": "0.1.21",
+      "upstreamCommit": "510c84db7651ee11501ba36b2eabb756571949e7",
+      "artifactHash": "2ed62dfe76ae6a552bdd12409d97cbbdf901021d1e97293751c056a18454fb64"
     },
     {
       "id": "ars-claude",
       "path": "p/c0a5016e",
-      "version": "0.1.42",
-      "upstreamCommit": "4dbab7671724de50341a6daa2d3a789267ae660b",
-      "artifactHash": "4efbca2a9d7304c7a38e47f062749abb009d704c06114e1f20419cc019ba4004"
+      "version": "0.1.43",
+      "upstreamCommit": "fb8161a413ece8d45a2d9f5026d8a58d72b8908e",
+      "artifactHash": "f52f5f6ee0eefe91e6c87053f00e7f8fbe48f779ec45839728107be43be25b91"
     },
     {
       "id": "codex-autoresearch",
@@ -61,9 +61,9 @@
     {
       "id": "aris",
       "path": "p/984b00ea",
-      "version": "0.1.19",
-      "upstreamCommit": "3c2cf025398bf4370ecad0f0ade11c5e1a62de36",
-      "artifactHash": "92cf0306c4a99fa17bca886dbe0d2b9b794df449de339059cd1761543162c2f7"
+      "version": "0.1.20",
+      "upstreamCommit": "0c9813cb6ee892a946e00446a95eb37c487d48dd",
+      "artifactHash": "f6c8174bc72234f75bd0e4ea7e513e1cc010dacd1826593f97ae2635e9757890"
     },
     {
       "id": "ai-research-skills",

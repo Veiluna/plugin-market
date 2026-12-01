@@ -12,7 +12,7 @@ Resolve resources relative to that original skill file. The upstream directory l
 Host-specific hooks, commands, MCP servers, subagents, and local browser sessions are prerequisites, not capabilities installed by this router.
 Use absolute paths to packaged helper scripts. Do not confuse the upstream resource directory with the user project or output directory.
 
-Source: https://github.com/Yuan1z0825/nature-skills/tree/efcd39d975ef7db817c9513e91ea83f6556739eb
+Source: https://github.com/Yuan1z0825/nature-skills/tree/510c84db7651ee11501ba36b2eabb756571949e7
 License: Apache-2.0
 
 ## Skills
