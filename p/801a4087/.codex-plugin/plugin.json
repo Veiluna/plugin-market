@@ -1,6 +1,6 @@
 {
   "name": "nature-skills",
-  "version": "0.1.21",
+  "version": "0.1.22",
   "description": "文献阅读、学术写作、审稿、引用与科研绘图工作流。",
   "author": {
     "name": "Veiluna"
@@ -29,6 +29,7 @@
     "././upstream/skills/nature-ref-verifier",
     "././upstream/skills/nature-response",
     "././upstream/skills/nature-reviewer",
+    "././upstream/skills/nature-rockmech",
     "././upstream/skills/nature-shared",
     "././upstream/skills/nature-social-science",
     "././upstream/skills/nature-statistics",
