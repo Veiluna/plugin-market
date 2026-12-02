@@ -5510,7 +5510,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "da4a514e19c6c47a2bb497d0cb3459d25a3d8898",
+            "commit": "ba622b1843aac019fe6c0a72b8d0a845449e09cb",
             "path": "p/8d81cc53"
           }
         }
@@ -5519,7 +5519,7 @@
     "nature-skills": {
       "repository": "Yuan1z0825/nature-skills",
       "branch": "main",
-      "sha": "510c84db7651ee11501ba36b2eabb756571949e7",
+      "sha": "3f036d8db022eadd1efb3058a432d69a3f3debad",
       "definitionDigest": "608238ff83d4aaa13a992bca8ea10ae45776160d3b9d4ae7c414ee2f5137ac2b",
       "packages": [
         {
@@ -5628,6 +5628,11 @@
               "name": "nature-reviewer",
               "description": "Provide evidence-grounded mock peer review of scientific manuscripts or excerpts, covering significance, validity, and major/minor concerns. Use for 模拟审稿、投稿前自审、审稿人视角评估; not author rebuttal drafting.",
               "path": "skills/nature-reviewer"
+            },
+            {
+              "name": "nature-rockmech",
+              "description": "NOT for Nature-portfolio targets. This is an overlay for English-language rock-mechanics and mining-engineering journals (IJRMMS, RMRE, TUST, IJMST, JRMGE); the `nature-` prefix is this repository's namespace, not the journal. Diagnose, restructure, or tighten manuscripts whose evidence is laboratory testing (uniaxial / triaxial / true-triaxial, cyclic, unloading, static-dynamic coupled, flawed or hole-containing specimens, acoustic emission and energy evolution, rock-backfill composites), numerical simulation (FLAC3D, PFC3D, DEM, phase field, MPM), or a mix of the two. Also covers borehole pressure relief and rockburst / coal-bump topics. Use for 岩石力学论文润色、采矿工程投稿、 中文稿投英文刊的改写、试验类或数值类稿件诊断. For Nature-family targets use nature-polishing instead: the stance conflicts.",
+              "path": "skills/nature-rockmech"
             },
             {
               "name": "nature-shared",
@@ -5796,6 +5801,11 @@
                 "path": "skills/nature-reviewer"
               },
               {
+                "name": "nature-rockmech",
+                "description": "NOT for Nature-portfolio targets. This is an overlay for English-language rock-mechanics and mining-engineering journals (IJRMMS, RMRE, TUST, IJMST, JRMGE); the `nature-` prefix is this repository's namespace, not the journal. Diagnose, restructure, or tighten manuscripts whose evidence is laboratory testing (uniaxial / triaxial / true-triaxial, cyclic, unloading, static-dynamic coupled, flawed or hole-containing specimens, acoustic emission and energy evolution, rock-backfill composites), numerical simulation (FLAC3D, PFC3D, DEM, phase field, MPM), or a mix of the two. Also covers borehole pressure relief and rockburst / coal-bump topics. Use for 岩石力学论文润色、采矿工程投稿、 中文稿投英文刊的改写、试验类或数值类稿件诊断. For Nature-family targets use nature-polishing instead: the stance conflicts.",
+                "path": "skills/nature-rockmech"
+              },
+              {
                 "name": "nature-shared",
                 "description": "Internal shared-reference support package for installed Nature Skills, including nature-writing, nature-polishing, nature-response, nature-reader, and nature-paper2ppt. Do not invoke it as a standalone user workflow. Load only the specific core or journal-format file requested by another Nature skill.",
                 "path": "skills/nature-shared"
@@ -5925,6 +5935,11 @@
                   "name": "nature-reviewer",
                   "description": "Provide evidence-grounded mock peer review of scientific manuscripts or excerpts, covering significance, validity, and major/minor concerns. Use for 模拟审稿、投稿前自审、审稿人视角评估; not author rebuttal drafting.",
                   "path": "skills/nature-reviewer"
+                },
+                {
+                  "name": "nature-rockmech",
+                  "description": "NOT for Nature-portfolio targets. This is an overlay for English-language rock-mechanics and mining-engineering journals (IJRMMS, RMRE, TUST, IJMST, JRMGE); the `nature-` prefix is this repository's namespace, not the journal. Diagnose, restructure, or tighten manuscripts whose evidence is laboratory testing (uniaxial / triaxial / true-triaxial, cyclic, unloading, static-dynamic coupled, flawed or hole-containing specimens, acoustic emission and energy evolution, rock-backfill composites), numerical simulation (FLAC3D, PFC3D, DEM, phase field, MPM), or a mix of the two. Also covers borehole pressure relief and rockburst / coal-bump topics. Use for 岩石力学论文润色、采矿工程投稿、 中文稿投英文刊的改写、试验类或数值类稿件诊断. For Nature-family targets use nature-polishing instead: the stance conflicts.",
+                  "path": "skills/nature-rockmech"
                 },
                 {
                   "name": "nature-shared",
@@ -6093,6 +6108,11 @@
                     "path": "skills/nature-reviewer"
                   },
                   {
+                    "name": "nature-rockmech",
+                    "description": "NOT for Nature-portfolio targets. This is an overlay for English-language rock-mechanics and mining-engineering journals (IJRMMS, RMRE, TUST, IJMST, JRMGE); the `nature-` prefix is this repository's namespace, not the journal. Diagnose, restructure, or tighten manuscripts whose evidence is laboratory testing (uniaxial / triaxial / true-triaxial, cyclic, unloading, static-dynamic coupled, flawed or hole-containing specimens, acoustic emission and energy evolution, rock-backfill composites), numerical simulation (FLAC3D, PFC3D, DEM, phase field, MPM), or a mix of the two. Also covers borehole pressure relief and rockburst / coal-bump topics. Use for 岩石力学论文润色、采矿工程投稿、 中文稿投英文刊的改写、试验类或数值类稿件诊断. For Nature-family targets use nature-polishing instead: the stance conflicts.",
+                    "path": "skills/nature-rockmech"
+                  },
+                  {
                     "name": "nature-shared",
                     "description": "Internal shared-reference support package for installed Nature Skills, including nature-writing, nature-polishing, nature-response, nature-reader, and nature-paper2ppt. Do not invoke it as a standalone user workflow. Load only the specific core or journal-format file requested by another Nature skill.",
                     "path": "skills/nature-shared"
@@ -6119,10 +6139,10 @@
           ],
           "repository": "Yuan1z0825/nature-skills",
           "license": "Apache-2.0",
-          "sha": "510c84db7651ee11501ba36b2eabb756571949e7",
-          "digest": "f8d1df779860c6dee03d13f65d6ea9766842edf052215238350ccc3dcb44f219",
-          "artifactHash": "2ed62dfe76ae6a552bdd12409d97cbbdf901021d1e97293751c056a18454fb64",
-          "distributionVersion": "0.1.21",
+          "sha": "3f036d8db022eadd1efb3058a432d69a3f3debad",
+          "digest": "9ff39103b1347dc2103f1200da35ecd0eba0e3bc6d9ff1243039bf4926db4be5",
+          "artifactHash": "688165eb58c6cbd0d0cca01e484dd528279feb49d4001c6e0152773f60303dbb",
+          "distributionVersion": "0.1.22",
           "packagePath": "p/801a4087",
           "genericSkillName": "nature-skills-suite",
           "genericSkillPath": "p/801a4087",
@@ -6170,7 +6190,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "da4a514e19c6c47a2bb497d0cb3459d25a3d8898",
+            "commit": "ba622b1843aac019fe6c0a72b8d0a845449e09cb",
             "path": "p/801a4087"
           }
         }
@@ -6179,7 +6199,7 @@
     "ars-claude": {
       "repository": "Imbad0202/academic-research-skills",
       "branch": "main",
-      "sha": "fb8161a413ece8d45a2d9f5026d8a58d72b8908e",
+      "sha": "2adf26d3dd86e79daee0cf2df49b85bb8e5ae7dc",
       "definitionDigest": "91f00348f68d64428c5352f4a341d5a080ed29496d637351b1d07ff085d80b7b",
       "packages": [
         {
@@ -6384,10 +6404,10 @@
           "repository": "Imbad0202/academic-research-skills",
           "family": "academic-research-skills",
           "license": "CC-BY-NC-4.0",
-          "sha": "fb8161a413ece8d45a2d9f5026d8a58d72b8908e",
-          "digest": "0b3578dfbe2c7b2ea4880e3dbb52e243849c30a5495782046ce9db3ae81ccb69",
-          "artifactHash": "f52f5f6ee0eefe91e6c87053f00e7f8fbe48f779ec45839728107be43be25b91",
-          "distributionVersion": "0.1.43",
+          "sha": "2adf26d3dd86e79daee0cf2df49b85bb8e5ae7dc",
+          "digest": "c16cd04fc93775349d807fa892ac624ba4147e5976cd35bf5e46845f3c8faab1",
+          "artifactHash": "10070990f40075c4a07d4dc0303308d3e3905d859e53de993afd9e06d13e52bc",
+          "distributionVersion": "0.1.44",
           "packagePath": "p/c0a5016e",
           "genericSkillName": "ars-claude-suite",
           "genericSkillPath": "p/c0a5016e",
@@ -6452,7 +6472,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "da4a514e19c6c47a2bb497d0cb3459d25a3d8898",
+            "commit": "ba622b1843aac019fe6c0a72b8d0a845449e09cb",
             "path": "p/c0a5016e"
           }
         }
@@ -6557,7 +6577,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "da4a514e19c6c47a2bb497d0cb3459d25a3d8898",
+            "commit": "ba622b1843aac019fe6c0a72b8d0a845449e09cb",
             "path": "p/8eb5d130"
           }
         }
@@ -6782,7 +6802,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "da4a514e19c6c47a2bb497d0cb3459d25a3d8898",
+            "commit": "ba622b1843aac019fe6c0a72b8d0a845449e09cb",
             "path": "p/cb0ad27a"
           }
         }
@@ -7032,7 +7052,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "da4a514e19c6c47a2bb497d0cb3459d25a3d8898",
+            "commit": "ba622b1843aac019fe6c0a72b8d0a845449e09cb",
             "path": "p/446dd741"
           }
         }
@@ -7214,7 +7234,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "da4a514e19c6c47a2bb497d0cb3459d25a3d8898",
+            "commit": "ba622b1843aac019fe6c0a72b8d0a845449e09cb",
             "path": "p/cdf7f8f8"
           }
         }
@@ -7311,7 +7331,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "da4a514e19c6c47a2bb497d0cb3459d25a3d8898",
+            "commit": "ba622b1843aac019fe6c0a72b8d0a845449e09cb",
             "path": "p/adc452eb"
           }
         }
@@ -7320,7 +7340,7 @@
     "aris": {
       "repository": "wanshuiyin/Auto-claude-code-research-in-sleep",
       "branch": "main",
-      "sha": "0c9813cb6ee892a946e00446a95eb37c487d48dd",
+      "sha": "ae2e4ae49d12ed8cce01f4927c43c7ade97271df",
       "definitionDigest": "a93a92104890816ffbeef9edceda63937ff16304ae63dc089e8fba0257563cf6",
       "packages": [
         {
@@ -10070,10 +10090,10 @@
           ],
           "repository": "wanshuiyin/Auto-claude-code-research-in-sleep",
           "license": "MIT",
-          "sha": "0c9813cb6ee892a946e00446a95eb37c487d48dd",
-          "digest": "a10e534f51b1c8814c93fa1c0830f421d627db73f2ff0f12fc8c2670f5586cea",
-          "artifactHash": "f6c8174bc72234f75bd0e4ea7e513e1cc010dacd1826593f97ae2635e9757890",
-          "distributionVersion": "0.1.20",
+          "sha": "ae2e4ae49d12ed8cce01f4927c43c7ade97271df",
+          "digest": "8b375dca3d9c11da780dcdce834ac2812432d09cbce382749a39a9f4779d4d1c",
+          "artifactHash": "36a380efdac5d6a54ade0af74155c1da2c3a34a1ee4f7ba70a05acd3d7d7d097",
+          "distributionVersion": "0.1.21",
           "packagePath": "p/984b00ea",
           "genericSkillName": "aris-suite",
           "genericSkillPath": "p/984b00ea",
@@ -10133,7 +10153,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "da4a514e19c6c47a2bb497d0cb3459d25a3d8898",
+            "commit": "ba622b1843aac019fe6c0a72b8d0a845449e09cb",
             "path": "p/984b00ea"
           }
         }
@@ -14782,7 +14802,7 @@
           ],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "da4a514e19c6c47a2bb497d0cb3459d25a3d8898",
+            "commit": "ba622b1843aac019fe6c0a72b8d0a845449e09cb",
             "path": "p/33cb358c"
           }
         }
@@ -14877,7 +14897,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "da4a514e19c6c47a2bb497d0cb3459d25a3d8898",
+            "commit": "ba622b1843aac019fe6c0a72b8d0a845449e09cb",
             "path": "p/bd3aad02"
           }
         }
@@ -15005,7 +15025,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "da4a514e19c6c47a2bb497d0cb3459d25a3d8898",
+            "commit": "ba622b1843aac019fe6c0a72b8d0a845449e09cb",
             "path": "p/506547a8"
           }
         }
