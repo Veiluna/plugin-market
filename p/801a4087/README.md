@@ -2,7 +2,7 @@
 
 文献阅读、学术写作、审稿、引用与科研绘图工作流。
 
-上游提交：3f036d8db022eadd1efb3058a432d69a3f3debad
+上游提交：6a259d65ec230815560d67dec4f56154a4cfbd49
 原始资源与许可证位于 ./upstream/。
 DSH 封装仅挂载 Skills，不修改模型、授权或运行配置。
 通用套件入口：nature-skills-suite
