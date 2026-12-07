@@ -5,9 +5,9 @@
     {
       "id": "scientific-agent-skills",
       "path": "p/8d81cc53",
-      "version": "0.1.11",
-      "upstreamCommit": "4c84072e38c381581b8217a314211d24cc20a4d3",
-      "artifactHash": "53f12e6c1e85268182fcec2619e2214ecbed0b7f78815e835f784b0b5e1d1d37"
+      "version": "0.1.12",
+      "upstreamCommit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+      "artifactHash": "1b65971055fd83ddb0e0c5496876fa10eb0c95854a8ca682def135c59a73f1c4"
     },
     {
       "id": "nature-skills",
