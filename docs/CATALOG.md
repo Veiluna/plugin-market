@@ -4,7 +4,7 @@
 
 | 仓库入口 ID | 上游仓库 | Skills | Codex | Claude Code | Cursor | DSH | 云端 | 授权 |
 | --- | --- | ---: | --- | --- | --- | --- | --- | --- |
-| scientific-agent-skills | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills/tree/4c84072e38c381581b8217a314211d24cc20a4d3) | 177 | native | skills-only | skills-only | skills-only | conditional | MIT |
+| scientific-agent-skills | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills/tree/06ce43d059369d7e1d7c3dad9f9df57c120f9368) | 177 | native | skills-only | skills-only | skills-only | conditional | MIT |
 | nature-skills | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills/tree/497aced63d4e31d4f433c63ba28fd5d217e3378e) | 25 | native | skills-only | skills-only | skills-only | conditional | Apache-2.0 |
 | ars-claude | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills/tree/28a5f9ffd4ed70a80013decbf523e0ddfb5ef256) | 5 | unsupported | native | skills-only | skills-only | conditional | CC-BY-NC-4.0 |
 | codex-autoresearch | [leo-lilinxiao/codex-autoresearch](https://github.com/leo-lilinxiao/codex-autoresearch/tree/0089369d803a2f3fa2a804aaf854c194cbc00241) | 1 | skills-only | unsupported | unsupported | unsupported | unsupported | MIT |
@@ -23,9 +23,9 @@
 
 生物、化学、医学、数据分析与科学写作技能库。
 
-- 上游版本：2.72.0；分发版本：0.1.11
+- 上游版本：2.72.0；分发版本：0.1.12
 - 原始技能数：177；通用安装提供一个保持原资源布局的套件入口。
-- 提交：4c84072e38c381581b8217a314211d24cc20a4d3
+- 提交：06ce43d059369d7e1d7c3dad9f9df57c120f9368
 - 验证：structure-validated（实际客户端验证记录见 docs/VERIFICATION.md）
 - 通用入口名：scientific-agent-skills-suite；递归发现技能的客户端也可能列出原始子技能。
 - 按具体技能安装 Python 依赖或配置外部服务

@@ -11,7 +11,7 @@
       "title": "scientific-agent-skills",
       "description": "生物、化学、医学、数据分析与科学写作技能库。",
       "author": "K-Dense-AI",
-      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/4c84072e38c381581b8217a314211d24cc20a4d3",
+      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/06ce43d059369d7e1d7c3dad9f9df57c120f9368",
       "repository": {
         "url": "https://github.com/K-Dense-AI/scientific-agent-skills"
       },
@@ -114,6 +114,19 @@
             "type": "git",
             "url": "https://github.com/Veiluna/plugin-market",
             "commit": "6289092ac5b4cce6c1d6a00d946d2621cf0f411c",
+            "path": "p/8d81cc53"
+          },
+          "engines": {
+            "dsh": "^0.2.1-rc.5"
+          }
+        },
+        {
+          "version": "0.1.12",
+          "publishTimestamp": 1796680419,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Veiluna/plugin-market",
+            "commit": "14bb7612f994ec73dee2441da4dcdf3b7f9f2361",
             "path": "p/8d81cc53"
           },
           "engines": {
