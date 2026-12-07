@@ -12,9 +12,9 @@
     {
       "id": "nature-skills",
       "path": "p/801a4087",
-      "version": "0.1.24",
-      "upstreamCommit": "91f6da071e3b45b633cc75aaac52e19d3660d468",
-      "artifactHash": "0edf175c10de013be210fb65b324fc5230d44005fe46b3f04dab5a5657a75f5c"
+      "version": "0.1.25",
+      "upstreamCommit": "497aced63d4e31d4f433c63ba28fd5d217e3378e",
+      "artifactHash": "830074c9cb7dfde74372571eaeafb09370c5180832135939d2ad4d1076b5bdd1"
     },
     {
       "id": "ars-claude",
