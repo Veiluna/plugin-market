@@ -2,10 +2,10 @@
   "sourceId": "ars-claude",
   "packageId": "ars-claude",
   "repository": "Imbad0202/academic-research-skills",
-  "commit": "140a4d60ec045f841b12718bf68f77cb14a1a4bc",
+  "commit": "d03c5ed3b0d2f23e94bd695190963145feb7d95a",
   "license": "CC-BY-NC-4.0",
   "upstreamVersion": "3.24.5",
-  "distributionVersion": "0.1.48",
-  "digest": "bb9b673a97b8c9f2f350b93cbd88bd5934f4be9769b517bfef00e1eb39db192f",
+  "distributionVersion": "0.1.49",
+  "digest": "95317f5f909dd2d931d22fb20b2789e5522b46ce49a3523d4cd0faf3545c16dc",
   "adapterVersion": "7"
 }
