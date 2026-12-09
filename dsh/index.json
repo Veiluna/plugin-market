@@ -140,7 +140,7 @@
       "title": "nature-skills",
       "description": "文献阅读、学术写作、审稿、引用与科研绘图工作流。",
       "author": "Yuan1z0825",
-      "homepage": "https://github.com/Yuan1z0825/nature-skills/tree/99c942dcdc5df35b9ab68d335e5b8214483d0748",
+      "homepage": "https://github.com/Yuan1z0825/nature-skills/tree/2b72399b117c475ea1d1854695a00369e18288d2",
       "repository": {
         "url": "https://github.com/Yuan1z0825/nature-skills"
       },
@@ -438,6 +438,19 @@
             "type": "git",
             "url": "https://github.com/Veiluna/plugin-market",
             "commit": "d5967eb47fd9e242290f3f5d62d075de38892980",
+            "path": "p/801a4087"
+          },
+          "engines": {
+            "dsh": "^0.2.1-rc.5"
+          }
+        },
+        {
+          "version": "0.1.27",
+          "publishTimestamp": 1796849852,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Veiluna/plugin-market",
+            "commit": "6a039f916e1c7baaa84c138793aa9736c4d2d5bc",
             "path": "p/801a4087"
           },
           "engines": {

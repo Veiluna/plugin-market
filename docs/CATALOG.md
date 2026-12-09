@@ -5,7 +5,7 @@
 | 仓库入口 ID | 上游仓库 | Skills | Codex | Claude Code | Cursor | DSH | 云端 | 授权 |
 | --- | --- | ---: | --- | --- | --- | --- | --- | --- |
 | scientific-agent-skills | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills/tree/06ce43d059369d7e1d7c3dad9f9df57c120f9368) | 177 | native | skills-only | skills-only | skills-only | conditional | MIT |
-| nature-skills | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills/tree/99c942dcdc5df35b9ab68d335e5b8214483d0748) | 25 | native | skills-only | skills-only | skills-only | conditional | Apache-2.0 |
+| nature-skills | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills/tree/2b72399b117c475ea1d1854695a00369e18288d2) | 25 | native | skills-only | skills-only | skills-only | conditional | Apache-2.0 |
 | ars-claude | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills/tree/d03c5ed3b0d2f23e94bd695190963145feb7d95a) | 5 | unsupported | native | skills-only | skills-only | conditional | CC-BY-NC-4.0 |
 | codex-autoresearch | [leo-lilinxiao/codex-autoresearch](https://github.com/leo-lilinxiao/codex-autoresearch/tree/0089369d803a2f3fa2a804aaf854c194cbc00241) | 1 | skills-only | unsupported | unsupported | unsupported | unsupported | MIT |
 | academic-toolkit | [zLanqing/codex-claude-academic-skills](https://github.com/zLanqing/codex-claude-academic-skills/tree/7ed6377f0efb6a38951b48ef03b19d996e454b1f) | 3 | skills-only | skills-only | skills-only | skills-only | conditional | MIT |
@@ -36,9 +36,9 @@
 
 文献阅读、学术写作、审稿、引用与科研绘图工作流。
 
-- 上游版本：0.1.0；分发版本：0.1.26
+- 上游版本：0.1.0；分发版本：0.1.27
 - 原始技能数：25；通用安装提供一个保持原资源布局的套件入口。
-- 提交：99c942dcdc5df35b9ab68d335e5b8214483d0748
+- 提交：2b72399b117c475ea1d1854695a00369e18288d2
 - 验证：structure-validated（实际客户端验证记录见 docs/VERIFICATION.md）
 - 通用入口名：nature-skills-suite；递归发现技能的客户端也可能列出原始子技能。
 - 共享 nature-shared 资源随套件分发
