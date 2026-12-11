@@ -12,16 +12,16 @@
     {
       "id": "nature-skills",
       "path": "p/801a4087",
-      "version": "0.1.28",
-      "upstreamCommit": "c6c803f9eb1174d82d4935e8134016d464048991",
-      "artifactHash": "563d0b50a48f74ef49b51c69231b4d45d4c5ddb49df984ee4e2ce1998edbc039"
+      "version": "0.1.29",
+      "upstreamCommit": "16c929d45e0f173009e6dc56c79e15058ce98060",
+      "artifactHash": "f58730324a0bd61e4433e8351f85e23335e05ec674d8e706cf15733184bb8203"
     },
     {
       "id": "ars-claude",
       "path": "p/c0a5016e",
-      "version": "0.1.50",
-      "upstreamCommit": "877fead524a3937a359cac989ff12afab66931f8",
-      "artifactHash": "d88a7f6647b4582c854436c34ae3a336769e88933b8699ff58234654932b5031"
+      "version": "0.1.51",
+      "upstreamCommit": "82eb8c1a9403144dbaa0232536a4b6360e341564",
+      "artifactHash": "124ec528eeee0c14042867bbd4199fa95ec792eaf4ce3d80afd8cd23765e86d3"
     },
     {
       "id": "codex-autoresearch",
