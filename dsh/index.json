@@ -140,7 +140,7 @@
       "title": "nature-skills",
       "description": "文献阅读、学术写作、审稿、引用与科研绘图工作流。",
       "author": "Yuan1z0825",
-      "homepage": "https://github.com/Yuan1z0825/nature-skills/tree/16c929d45e0f173009e6dc56c79e15058ce98060",
+      "homepage": "https://github.com/Yuan1z0825/nature-skills/tree/0f3ef4c81e813a12114347567689365f09b8bd7a",
       "repository": {
         "url": "https://github.com/Yuan1z0825/nature-skills"
       },
@@ -482,6 +482,19 @@
           "engines": {
             "dsh": "^0.2.1-rc.5"
           }
+        },
+        {
+          "version": "0.1.30",
+          "publishTimestamp": 1797130458,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Veiluna/plugin-market",
+            "commit": "18f13f8003c082c710964e6ac2baa2d015efa1ba",
+            "path": "p/801a4087"
+          },
+          "engines": {
+            "dsh": "^0.2.1-rc.5"
+          }
         }
       ]
     },
@@ -490,7 +503,7 @@
       "title": "academic-research-skills",
       "description": "ARS 的 Claude Code 原生科研、写作、评审与修订流水线。",
       "author": "Imbad0202",
-      "homepage": "https://github.com/Imbad0202/academic-research-skills/tree/945ab12a08a106dfe58a4233620371295ca59627",
+      "homepage": "https://github.com/Imbad0202/academic-research-skills/tree/b6452dd7294ca0c34eded07bc8e5fac723528359",
       "repository": {
         "url": "https://github.com/Imbad0202/academic-research-skills"
       },
@@ -1126,6 +1139,19 @@
             "type": "git",
             "url": "https://github.com/Veiluna/plugin-market",
             "commit": "979408f2037788d331476953d24d9b3bbe95106d",
+            "path": "p/c0a5016e"
+          },
+          "engines": {
+            "dsh": "^0.2.1-rc.5"
+          }
+        },
+        {
+          "version": "0.1.54",
+          "publishTimestamp": 1797130458,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Veiluna/plugin-market",
+            "commit": "18f13f8003c082c710964e6ac2baa2d015efa1ba",
             "path": "p/c0a5016e"
           },
           "engines": {

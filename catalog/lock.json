@@ -5510,7 +5510,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "979408f2037788d331476953d24d9b3bbe95106d",
+            "commit": "18f13f8003c082c710964e6ac2baa2d015efa1ba",
             "path": "p/8d81cc53"
           }
         }
@@ -5519,7 +5519,7 @@
     "nature-skills": {
       "repository": "Yuan1z0825/nature-skills",
       "branch": "main",
-      "sha": "16c929d45e0f173009e6dc56c79e15058ce98060",
+      "sha": "0f3ef4c81e813a12114347567689365f09b8bd7a",
       "definitionDigest": "608238ff83d4aaa13a992bca8ea10ae45776160d3b9d4ae7c414ee2f5137ac2b",
       "packages": [
         {
@@ -6139,10 +6139,10 @@
           ],
           "repository": "Yuan1z0825/nature-skills",
           "license": "Apache-2.0",
-          "sha": "16c929d45e0f173009e6dc56c79e15058ce98060",
-          "digest": "bbf953ccdde724a1cedbe72d0f2502222be7d236def99acc9aa187992731c92b",
-          "artifactHash": "f58730324a0bd61e4433e8351f85e23335e05ec674d8e706cf15733184bb8203",
-          "distributionVersion": "0.1.29",
+          "sha": "0f3ef4c81e813a12114347567689365f09b8bd7a",
+          "digest": "41e5aab9da322d47d9ffb34bff246ca9f2cf850bbcc129f78e1e3c4aaf7b2775",
+          "artifactHash": "98e3dabc04c1a9ed17af9a598782fd3948e795e3836f6e1844a0676b7bdee313",
+          "distributionVersion": "0.1.30",
           "packagePath": "p/801a4087",
           "genericSkillName": "nature-skills-suite",
           "genericSkillPath": "p/801a4087",
@@ -6190,7 +6190,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "979408f2037788d331476953d24d9b3bbe95106d",
+            "commit": "18f13f8003c082c710964e6ac2baa2d015efa1ba",
             "path": "p/801a4087"
           }
         }
@@ -6199,7 +6199,7 @@
     "ars-claude": {
       "repository": "Imbad0202/academic-research-skills",
       "branch": "main",
-      "sha": "945ab12a08a106dfe58a4233620371295ca59627",
+      "sha": "b6452dd7294ca0c34eded07bc8e5fac723528359",
       "definitionDigest": "91f00348f68d64428c5352f4a341d5a080ed29496d637351b1d07ff085d80b7b",
       "packages": [
         {
@@ -6240,7 +6240,7 @@
               "root": ".",
               "manifest": {
                 "name": "academic-research-skills",
-                "version": "3.24.5",
+                "version": "3.24.6",
                 "description": "Contract-audited academic research pipeline for Claude Code: research → write → review → revise → finalize. 5 skills, 35 modes, 43 prompt roles (4 plugin-exposed agents; the rest run inline by default), v3.7.3 + v3.8 L3 claim-faithfulness gate, v3.9.0 cross-index triangulation, v3.10 triangulation policy layer, v3.11 deterministic citation verification gate (#182). Capability ceilings: docs/STAGE_CAPABILITY_MATRIX.md.",
                 "author": {
                   "name": "Cheng-I Wu",
@@ -6299,7 +6299,7 @@
               }
             ]
           },
-          "upstreamVersion": "3.24.5",
+          "upstreamVersion": "3.24.6",
           "upstreamPackages": [
             {
               "id": "ars-claude",
@@ -6339,7 +6339,7 @@
                   "root": ".",
                   "manifest": {
                     "name": "academic-research-skills",
-                    "version": "3.24.5",
+                    "version": "3.24.6",
                     "description": "Contract-audited academic research pipeline for Claude Code: research → write → review → revise → finalize. 5 skills, 35 modes, 43 prompt roles (4 plugin-exposed agents; the rest run inline by default), v3.7.3 + v3.8 L3 claim-faithfulness gate, v3.9.0 cross-index triangulation, v3.10 triangulation policy layer, v3.11 deterministic citation verification gate (#182). Capability ceilings: docs/STAGE_CAPABILITY_MATRIX.md.",
                     "author": {
                       "name": "Cheng-I Wu",
@@ -6398,16 +6398,16 @@
                   }
                 ]
               },
-              "upstreamVersion": "3.24.5"
+              "upstreamVersion": "3.24.6"
             }
           ],
           "repository": "Imbad0202/academic-research-skills",
           "family": "academic-research-skills",
           "license": "CC-BY-NC-4.0",
-          "sha": "945ab12a08a106dfe58a4233620371295ca59627",
-          "digest": "bb18bcca0e50fde46c609096a2714d6cb10a2cc994f0f6207753ff90515b766d",
-          "artifactHash": "df1831d11c8291f47b1b87ca442ac79bcd07f5f99e611ca5afa7a4f849693794",
-          "distributionVersion": "0.1.53",
+          "sha": "b6452dd7294ca0c34eded07bc8e5fac723528359",
+          "digest": "a7f9eb5ddb7b5b47a83fbbf6061c7a39711047f28efe62b2d9180ea735dc2e6e",
+          "artifactHash": "015dadb68429245d5f491d244f13a6890be7914a9ca84f66bfacaff0d33a25cb",
+          "distributionVersion": "0.1.54",
           "packagePath": "p/c0a5016e",
           "genericSkillName": "ars-claude-suite",
           "genericSkillPath": "p/c0a5016e",
@@ -6472,7 +6472,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "979408f2037788d331476953d24d9b3bbe95106d",
+            "commit": "18f13f8003c082c710964e6ac2baa2d015efa1ba",
             "path": "p/c0a5016e"
           }
         }
@@ -6577,7 +6577,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "979408f2037788d331476953d24d9b3bbe95106d",
+            "commit": "18f13f8003c082c710964e6ac2baa2d015efa1ba",
             "path": "p/8eb5d130"
           }
         }
@@ -6802,7 +6802,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "979408f2037788d331476953d24d9b3bbe95106d",
+            "commit": "18f13f8003c082c710964e6ac2baa2d015efa1ba",
             "path": "p/cb0ad27a"
           }
         }
@@ -7052,7 +7052,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "979408f2037788d331476953d24d9b3bbe95106d",
+            "commit": "18f13f8003c082c710964e6ac2baa2d015efa1ba",
             "path": "p/446dd741"
           }
         }
@@ -7234,7 +7234,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "979408f2037788d331476953d24d9b3bbe95106d",
+            "commit": "18f13f8003c082c710964e6ac2baa2d015efa1ba",
             "path": "p/cdf7f8f8"
           }
         }
@@ -7331,7 +7331,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "979408f2037788d331476953d24d9b3bbe95106d",
+            "commit": "18f13f8003c082c710964e6ac2baa2d015efa1ba",
             "path": "p/adc452eb"
           }
         }
@@ -10153,7 +10153,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "979408f2037788d331476953d24d9b3bbe95106d",
+            "commit": "18f13f8003c082c710964e6ac2baa2d015efa1ba",
             "path": "p/984b00ea"
           }
         }
@@ -14802,7 +14802,7 @@
           ],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "979408f2037788d331476953d24d9b3bbe95106d",
+            "commit": "18f13f8003c082c710964e6ac2baa2d015efa1ba",
             "path": "p/33cb358c"
           }
         }
@@ -14897,7 +14897,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "979408f2037788d331476953d24d9b3bbe95106d",
+            "commit": "18f13f8003c082c710964e6ac2baa2d015efa1ba",
             "path": "p/bd3aad02"
           }
         }
@@ -15025,7 +15025,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "979408f2037788d331476953d24d9b3bbe95106d",
+            "commit": "18f13f8003c082c710964e6ac2baa2d015efa1ba",
             "path": "p/506547a8"
           }
         }
