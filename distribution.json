@@ -19,9 +19,9 @@
     {
       "id": "ars-claude",
       "path": "p/c0a5016e",
-      "version": "0.1.55",
-      "upstreamCommit": "961215c6ae858de58c294f36929b7c97fc95ac96",
-      "artifactHash": "2c482ede7496d9b7010af571ffdf18e934725231c1a034ddce02e3b6afd9be94"
+      "version": "0.1.56",
+      "upstreamCommit": "90e4ea0a29e39c360eccf2f5e2119812fa8dae56",
+      "artifactHash": "6456ce98d6ce2e06c822caeaadcb1b987ae41e77081136f262e29027c842df76"
     },
     {
       "id": "codex-autoresearch",
@@ -61,9 +61,9 @@
     {
       "id": "aris",
       "path": "p/984b00ea",
-      "version": "0.1.21",
-      "upstreamCommit": "ae2e4ae49d12ed8cce01f4927c43c7ade97271df",
-      "artifactHash": "36a380efdac5d6a54ade0af74155c1da2c3a34a1ee4f7ba70a05acd3d7d7d097"
+      "version": "0.1.22",
+      "upstreamCommit": "676f77f0b4bb0d6e76a9188517f550d60fe4b1e6",
+      "artifactHash": "34fb6b3d2b3b13342dacb040db3cc155da4ce9871c7fd7b9f0442e4413ad84ce"
     },
     {
       "id": "ai-research-skills",
