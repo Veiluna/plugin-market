@@ -503,7 +503,7 @@
       "title": "academic-research-skills",
       "description": "ARS 的 Claude Code 原生科研、写作、评审与修订流水线。",
       "author": "Imbad0202",
-      "homepage": "https://github.com/Imbad0202/academic-research-skills/tree/961215c6ae858de58c294f36929b7c97fc95ac96",
+      "homepage": "https://github.com/Imbad0202/academic-research-skills/tree/90e4ea0a29e39c360eccf2f5e2119812fa8dae56",
       "repository": {
         "url": "https://github.com/Imbad0202/academic-research-skills"
       },
@@ -1170,6 +1170,19 @@
           "engines": {
             "dsh": "^0.2.1-rc.5"
           }
+        },
+        {
+          "version": "0.1.56",
+          "publishTimestamp": 1797234811,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Veiluna/plugin-market",
+            "commit": "d2bf453a64a76580d9aff7bfdbf30f5072b2ca12",
+            "path": "p/c0a5016e"
+          },
+          "engines": {
+            "dsh": "^0.2.1-rc.5"
+          }
         }
       ]
     },
@@ -1292,7 +1305,7 @@
       "title": "Auto-claude-code-research-in-sleep",
       "description": "ARIS 文献、实验、论文写作与跨模型评审套件。",
       "author": "wanshuiyin",
-      "homepage": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/tree/ae2e4ae49d12ed8cce01f4927c43c7ade97271df",
+      "homepage": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/tree/676f77f0b4bb0d6e76a9188517f550d60fe4b1e6",
       "repository": {
         "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep"
       },
@@ -1525,6 +1538,19 @@
             "type": "git",
             "url": "https://github.com/Veiluna/plugin-market",
             "commit": "ba622b1843aac019fe6c0a72b8d0a845449e09cb",
+            "path": "p/984b00ea"
+          },
+          "engines": {
+            "dsh": "^0.2.1-rc.5"
+          }
+        },
+        {
+          "version": "0.1.22",
+          "publishTimestamp": 1797234811,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Veiluna/plugin-market",
+            "commit": "d2bf453a64a76580d9aff7bfdbf30f5072b2ca12",
             "path": "p/984b00ea"
           },
           "engines": {
