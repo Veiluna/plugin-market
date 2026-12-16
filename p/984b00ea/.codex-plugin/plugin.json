@@ -1,6 +1,6 @@
 {
   "name": "aris",
-  "version": "0.1.22",
+  "version": "0.1.23",
   "description": "ARIS 文献、实验、论文写作与跨模型评审套件。",
   "author": {
     "name": "Veiluna"
@@ -94,6 +94,7 @@
     "././upstream/skills/skills-codex/training-check",
     "././upstream/skills/skills-codex/vast-gpu",
     "././upstream/skills/skills-codex/web-debug-search",
+    "././upstream/skills/skills-codex/webrouter-search",
     "././upstream/skills/skills-codex/wiki-enrich",
     "././upstream/skills/skills-codex/writing-systems-papers"
   ]
