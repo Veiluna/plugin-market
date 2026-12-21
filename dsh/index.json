@@ -11,7 +11,7 @@
       "title": "scientific-agent-skills",
       "description": "生物、化学、医学、数据分析与科学写作技能库。",
       "author": "K-Dense-AI",
-      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/157fc7be3a4b6784821be0b58fa19d69b26990e0",
+      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/e4e38c16181e688f379e7fbe287a9fae882b447d",
       "repository": {
         "url": "https://github.com/K-Dense-AI/scientific-agent-skills"
       },
@@ -140,6 +140,19 @@
             "type": "git",
             "url": "https://github.com/Veiluna/plugin-market",
             "commit": "f7d795d9da14cfa0b1601541fdb716775f333ce4",
+            "path": "p/8d81cc53"
+          },
+          "engines": {
+            "dsh": "^0.2.1-rc.5"
+          }
+        },
+        {
+          "version": "0.1.14",
+          "publishTimestamp": 1797879429,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Veiluna/plugin-market",
+            "commit": "4e369072e9613415c6fdf6b987e5c0dd068c3385",
             "path": "p/8d81cc53"
           },
           "engines": {
@@ -555,7 +568,7 @@
       "title": "academic-research-skills",
       "description": "ARS 的 Claude Code 原生科研、写作、评审与修订流水线。",
       "author": "Imbad0202",
-      "homepage": "https://github.com/Imbad0202/academic-research-skills/tree/8a70cb5a6e0a65ed884cc17478533eb655dcdf02",
+      "homepage": "https://github.com/Imbad0202/academic-research-skills/tree/03fec682c90232eb16699b994a6571434ac79e75",
       "repository": {
         "url": "https://github.com/Imbad0202/academic-research-skills"
       },
@@ -1373,6 +1386,19 @@
             "type": "git",
             "url": "https://github.com/Veiluna/plugin-market",
             "commit": "fb5cd16972af61ee123be81b86196df467155961",
+            "path": "p/c0a5016e"
+          },
+          "engines": {
+            "dsh": "^0.2.1-rc.5"
+          }
+        },
+        {
+          "version": "0.1.68",
+          "publishTimestamp": 1797879429,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Veiluna/plugin-market",
+            "commit": "4e369072e9613415c6fdf6b987e5c0dd068c3385",
             "path": "p/c0a5016e"
           },
           "engines": {
