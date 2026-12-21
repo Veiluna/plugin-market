@@ -2,10 +2,10 @@
   "sourceId": "scientific-agent-skills",
   "packageId": "scientific-agent-skills",
   "repository": "K-Dense-AI/scientific-agent-skills",
-  "commit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
+  "commit": "e4e38c16181e688f379e7fbe287a9fae882b447d",
   "license": "MIT",
   "upstreamVersion": "2.72.0",
-  "distributionVersion": "0.1.13",
-  "digest": "bc745e434ae2eb529bd8dbcddb702104d24d77cdab65f3e5e5d257d745f23711",
+  "distributionVersion": "0.1.14",
+  "digest": "6fb7cd41c35c1b3524dabf473110d3f1248a4c0a5e29a4a3ed93a4d1ba077cfc",
   "adapterVersion": "7"
 }

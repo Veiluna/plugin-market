@@ -5,9 +5,9 @@
     {
       "id": "scientific-agent-skills",
       "path": "p/8d81cc53",
-      "version": "0.1.13",
-      "upstreamCommit": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
-      "artifactHash": "cdec7a01065f93334e458d690e6d274e4bad81c5f3dd50b66edfc49a0adfdcc5"
+      "version": "0.1.14",
+      "upstreamCommit": "e4e38c16181e688f379e7fbe287a9fae882b447d",
+      "artifactHash": "71de0148d81b3e86bb1cc2567a7a76a7bcf56d10b7f23435d03df86e2db65d26"
     },
     {
       "id": "nature-skills",
@@ -19,9 +19,9 @@
     {
       "id": "ars-claude",
       "path": "p/c0a5016e",
-      "version": "0.1.67",
-      "upstreamCommit": "8a70cb5a6e0a65ed884cc17478533eb655dcdf02",
-      "artifactHash": "6322c4a833b4c01ba513cf0a9a9147aa18bae5def275b16473cb608ccadaafc6"
+      "version": "0.1.68",
+      "upstreamCommit": "03fec682c90232eb16699b994a6571434ac79e75",
+      "artifactHash": "caecdaf36af547084d893b61da4b8d454e3578ffd9dec2af98bd30a2111ac9e0"
     },
     {
       "id": "codex-autoresearch",
@@ -40,9 +40,9 @@
     {
       "id": "ars-codex",
       "path": "p/446dd741",
-      "version": "0.1.3",
-      "upstreamCommit": "75340519f3679592a1a1033726448616ab5322f0",
-      "artifactHash": "59f3a8278b567fde35397f3f10d3339c330be49caa1f5cd02dfcdc48a5472ae6"
+      "version": "0.1.4",
+      "upstreamCommit": "834219b9975dc543da2a1ca9185e4664c07c6065",
+      "artifactHash": "ef4e46b590770ad73e3cac56256deca6a8e7df95e58b1e12705b1269b62c1576"
     },
     {
       "id": "live-session-fetcher",

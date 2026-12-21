@@ -2,10 +2,10 @@
   "sourceId": "ars-codex",
   "packageId": "ars-codex",
   "repository": "Imbad0202/academic-research-skills-codex",
-  "commit": "75340519f3679592a1a1033726448616ab5322f0",
+  "commit": "834219b9975dc543da2a1ca9185e4664c07c6065",
   "license": "CC-BY-NC-4.0",
   "upstreamVersion": "3.24.6",
-  "distributionVersion": "0.1.3",
-  "digest": "58007dbda9a96c567055d4be70dbdedb543df1bf4f75cd2809c24bb8b09feab2",
+  "distributionVersion": "0.1.4",
+  "digest": "a0adff8ff108bdc3c6a52aa4bf6871a77cb4506625433c2c86e884444800fc4c",
   "adapterVersion": "7"
 }
