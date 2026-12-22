@@ -166,7 +166,7 @@
       "title": "nature-skills",
       "description": "文献阅读、学术写作、审稿、引用与科研绘图工作流。",
       "author": "Yuan1z0825",
-      "homepage": "https://github.com/Yuan1z0825/nature-skills/tree/4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+      "homepage": "https://github.com/Yuan1z0825/nature-skills/tree/bbfb140bf5ce6172eac39a92f705cd187d0402bf",
       "repository": {
         "url": "https://github.com/Yuan1z0825/nature-skills"
       },
@@ -560,6 +560,19 @@
           "engines": {
             "dsh": "^0.2.1-rc.5"
           }
+        },
+        {
+          "version": "0.1.34",
+          "publishTimestamp": 1797929644,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Veiluna/plugin-market",
+            "commit": "a3c2e7f1c6cf211765ab9b0603b1b64d44ed5884",
+            "path": "p/801a4087"
+          },
+          "engines": {
+            "dsh": "^0.2.1-rc.5"
+          }
         }
       ]
     },
@@ -568,7 +581,7 @@
       "title": "academic-research-skills",
       "description": "ARS 的 Claude Code 原生科研、写作、评审与修订流水线。",
       "author": "Imbad0202",
-      "homepage": "https://github.com/Imbad0202/academic-research-skills/tree/03fec682c90232eb16699b994a6571434ac79e75",
+      "homepage": "https://github.com/Imbad0202/academic-research-skills/tree/8fe2f06ed7059b66aa07f40e0ecbfdfb4189dfbb",
       "repository": {
         "url": "https://github.com/Imbad0202/academic-research-skills"
       },
@@ -1399,6 +1412,19 @@
             "type": "git",
             "url": "https://github.com/Veiluna/plugin-market",
             "commit": "4e369072e9613415c6fdf6b987e5c0dd068c3385",
+            "path": "p/c0a5016e"
+          },
+          "engines": {
+            "dsh": "^0.2.1-rc.5"
+          }
+        },
+        {
+          "version": "0.1.69",
+          "publishTimestamp": 1797929644,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Veiluna/plugin-market",
+            "commit": "a3c2e7f1c6cf211765ab9b0603b1b64d44ed5884",
             "path": "p/c0a5016e"
           },
           "engines": {
