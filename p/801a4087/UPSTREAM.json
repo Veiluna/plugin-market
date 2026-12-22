@@ -2,10 +2,10 @@
   "sourceId": "nature-skills",
   "packageId": "nature-skills",
   "repository": "Yuan1z0825/nature-skills",
-  "commit": "4924448ea5bead6c0727f2bd28adf98a16cc32b1",
+  "commit": "bbfb140bf5ce6172eac39a92f705cd187d0402bf",
   "license": "Apache-2.0",
   "upstreamVersion": "0.1.0",
-  "distributionVersion": "0.1.33",
-  "digest": "7619c9d47bbf693d6c3b35b5e35699289c20edbc79d1122e680219441c3eab8e",
+  "distributionVersion": "0.1.34",
+  "digest": "69c393826435140d23d106fbc351e9adb22f996e1999ae2d6f54525b4d85f101",
   "adapterVersion": "7"
 }
