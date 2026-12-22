@@ -44,7 +44,7 @@
       "repository": "Imbad0202/academic-research-skills-codex",
       "family": "academic-research-skills",
       "license": "CC-BY-NC-4.0",
-      "sha": "834219b9975dc543da2a1ca9185e4664c07c6065",
+      "sha": "39d047c8d671970c560029b7a4c8b69b75efc1ea",
       "status": "ready"
     },
     {
@@ -5594,7 +5594,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "a3c2e7f1c6cf211765ab9b0603b1b64d44ed5884",
+        "commit": "23c3cdda4878b4ce82ea49d368dd5bdbb91d4650",
         "path": "p/8d81cc53"
       }
     },
@@ -6266,7 +6266,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "a3c2e7f1c6cf211765ab9b0603b1b64d44ed5884",
+        "commit": "23c3cdda4878b4ce82ea49d368dd5bdbb91d4650",
         "path": "p/801a4087"
       }
     },
@@ -6540,7 +6540,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "a3c2e7f1c6cf211765ab9b0603b1b64d44ed5884",
+        "commit": "23c3cdda4878b4ce82ea49d368dd5bdbb91d4650",
         "path": "p/c0a5016e"
       }
     },
@@ -6637,7 +6637,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "a3c2e7f1c6cf211765ab9b0603b1b64d44ed5884",
+        "commit": "23c3cdda4878b4ce82ea49d368dd5bdbb91d4650",
         "path": "p/8eb5d130"
       }
     },
@@ -6854,7 +6854,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "a3c2e7f1c6cf211765ab9b0603b1b64d44ed5884",
+        "commit": "23c3cdda4878b4ce82ea49d368dd5bdbb91d4650",
         "path": "p/cb0ad27a"
       }
     },
@@ -6867,7 +6867,7 @@
       "skills": [
         {
           "name": "academic-research-suite",
-          "description": "ARS-Codex research, writing, manuscript review, study screening, and experiments. Use for deep research, literature or systematic reviews, meta-analysis, research questions, drafts, revisions, roadmaps, abstracts, citations, integrity checks, peer review, research-to-paper. Screen records: sr-screener. Citation triggers: check citations, look over the refs, 檢查引用, 檢查參考文獻, 인용 확인, 인용 형식 검사. Korean: 논문 심사, 논문 수정, 초록 작성, 체계적 문헌고찰, 연구부터 논문까지. Español: revisión de literatura, revisar artículo, enmendar mi artículo, escribir resumen, investigación a artículo. Also use for ARS aliases: /ars-plan, /ars-outline, /ars-abstract, /ars-lit-review, /ars-citation-check, /ars-disclosure, /ars-format-convert, /ars-3w, /ars-revision-coach, /ars-revision, /ars-reviewer, /ars-mark-read, /ars-unmark-read, /ars-cache-invalidate, /ars-rebuttal-audit, /ars-full. Prompts, references, templates, and contracts live under ars/.",
+          "description": "ARS-Codex research, writing, manuscript review, study screening, and experiments. Use for deep research, literature or systematic reviews, meta-analysis, research questions, drafts, revisions (edit part of my paper, 修改論文段落), roadmaps, abstracts, citations, integrity checks, peer review, research-to-paper. Screen records: sr-screener. Citation triggers: check citations, look over the refs, 檢查引用, 檢查參考文獻, 인용 확인, 인용 형식 검사. Korean: 논문 심사, 논문 수정, 초록 작성, 체계적 문헌고찰, 연구부터 논문까지. Español: revisión de literatura, revisar artículo, enmendar mi artículo, escribir resumen, investigación a artículo. Also use for ARS aliases: /ars-plan, /ars-outline, /ars-abstract, /ars-lit-review, /ars-citation-check, /ars-disclosure, /ars-format-convert, /ars-3w, /ars-revision-coach, /ars-revision, /ars-reviewer, /ars-mark-read, /ars-unmark-read, /ars-cache-invalidate, /ars-rebuttal-audit, /ars-full. Prompts, references, templates, and contracts live under ars/.",
           "path": "plugins/ars-codex/skills/academic-research-suite"
         }
       ],
@@ -6876,7 +6876,7 @@
           "root": "plugins/ars-codex",
           "manifest": {
             "name": "ars-codex",
-            "version": "3.24.6",
+            "version": "3.24.7",
             "description": "ARS-Codex is the Codex-native sibling of Academic Research Skills for deep research, academic writing, manuscript review, protocol-driven study screening, research pipelines, and experiment planning.",
             "author": {
               "name": "Imbad0202",
@@ -6939,12 +6939,12 @@
         "codex": [
           {
             "name": "academic-research-suite",
-            "description": "ARS-Codex research, writing, manuscript review, study screening, and experiments. Use for deep research, literature or systematic reviews, meta-analysis, research questions, drafts, revisions, roadmaps, abstracts, citations, integrity checks, peer review, research-to-paper. Screen records: sr-screener. Citation triggers: check citations, look over the refs, 檢查引用, 檢查參考文獻, 인용 확인, 인용 형식 검사. Korean: 논문 심사, 논문 수정, 초록 작성, 체계적 문헌고찰, 연구부터 논문까지. Español: revisión de literatura, revisar artículo, enmendar mi artículo, escribir resumen, investigación a artículo. Also use for ARS aliases: /ars-plan, /ars-outline, /ars-abstract, /ars-lit-review, /ars-citation-check, /ars-disclosure, /ars-format-convert, /ars-3w, /ars-revision-coach, /ars-revision, /ars-reviewer, /ars-mark-read, /ars-unmark-read, /ars-cache-invalidate, /ars-rebuttal-audit, /ars-full. Prompts, references, templates, and contracts live under ars/.",
+            "description": "ARS-Codex research, writing, manuscript review, study screening, and experiments. Use for deep research, literature or systematic reviews, meta-analysis, research questions, drafts, revisions (edit part of my paper, 修改論文段落), roadmaps, abstracts, citations, integrity checks, peer review, research-to-paper. Screen records: sr-screener. Citation triggers: check citations, look over the refs, 檢查引用, 檢查參考文獻, 인용 확인, 인용 형식 검사. Korean: 논문 심사, 논문 수정, 초록 작성, 체계적 문헌고찰, 연구부터 논문까지. Español: revisión de literatura, revisar artículo, enmendar mi artículo, escribir resumen, investigación a artículo. Also use for ARS aliases: /ars-plan, /ars-outline, /ars-abstract, /ars-lit-review, /ars-citation-check, /ars-disclosure, /ars-format-convert, /ars-3w, /ars-revision-coach, /ars-revision, /ars-reviewer, /ars-mark-read, /ars-unmark-read, /ars-cache-invalidate, /ars-rebuttal-audit, /ars-full. Prompts, references, templates, and contracts live under ars/.",
             "path": "plugins/ars-codex/skills/academic-research-suite"
           }
         ]
       },
-      "upstreamVersion": "3.24.6",
+      "upstreamVersion": "3.24.7",
       "upstreamPackages": [
         {
           "id": "ars-codex-ars-codex",
@@ -6955,7 +6955,7 @@
           "skills": [
             {
               "name": "academic-research-suite",
-              "description": "ARS-Codex research, writing, manuscript review, study screening, and experiments. Use for deep research, literature or systematic reviews, meta-analysis, research questions, drafts, revisions, roadmaps, abstracts, citations, integrity checks, peer review, research-to-paper. Screen records: sr-screener. Citation triggers: check citations, look over the refs, 檢查引用, 檢查參考文獻, 인용 확인, 인용 형식 검사. Korean: 논문 심사, 논문 수정, 초록 작성, 체계적 문헌고찰, 연구부터 논문까지. Español: revisión de literatura, revisar artículo, enmendar mi artículo, escribir resumen, investigación a artículo. Also use for ARS aliases: /ars-plan, /ars-outline, /ars-abstract, /ars-lit-review, /ars-citation-check, /ars-disclosure, /ars-format-convert, /ars-3w, /ars-revision-coach, /ars-revision, /ars-reviewer, /ars-mark-read, /ars-unmark-read, /ars-cache-invalidate, /ars-rebuttal-audit, /ars-full. Prompts, references, templates, and contracts live under ars/.",
+              "description": "ARS-Codex research, writing, manuscript review, study screening, and experiments. Use for deep research, literature or systematic reviews, meta-analysis, research questions, drafts, revisions (edit part of my paper, 修改論文段落), roadmaps, abstracts, citations, integrity checks, peer review, research-to-paper. Screen records: sr-screener. Citation triggers: check citations, look over the refs, 檢查引用, 檢查參考文獻, 인용 확인, 인용 형식 검사. Korean: 논문 심사, 논문 수정, 초록 작성, 체계적 문헌고찰, 연구부터 논문까지. Español: revisión de literatura, revisar artículo, enmendar mi artículo, escribir resumen, investigación a artículo. Also use for ARS aliases: /ars-plan, /ars-outline, /ars-abstract, /ars-lit-review, /ars-citation-check, /ars-disclosure, /ars-format-convert, /ars-3w, /ars-revision-coach, /ars-revision, /ars-reviewer, /ars-mark-read, /ars-unmark-read, /ars-cache-invalidate, /ars-rebuttal-audit, /ars-full. Prompts, references, templates, and contracts live under ars/.",
               "path": "plugins/ars-codex/skills/academic-research-suite"
             }
           ],
@@ -6964,7 +6964,7 @@
               "root": "plugins/ars-codex",
               "manifest": {
                 "name": "ars-codex",
-                "version": "3.24.6",
+                "version": "3.24.7",
                 "description": "ARS-Codex is the Codex-native sibling of Academic Research Skills for deep research, academic writing, manuscript review, protocol-driven study screening, research pipelines, and experiment planning.",
                 "author": {
                   "name": "Imbad0202",
@@ -7027,21 +7027,21 @@
             "codex": [
               {
                 "name": "academic-research-suite",
-                "description": "ARS-Codex research, writing, manuscript review, study screening, and experiments. Use for deep research, literature or systematic reviews, meta-analysis, research questions, drafts, revisions, roadmaps, abstracts, citations, integrity checks, peer review, research-to-paper. Screen records: sr-screener. Citation triggers: check citations, look over the refs, 檢查引用, 檢查參考文獻, 인용 확인, 인용 형식 검사. Korean: 논문 심사, 논문 수정, 초록 작성, 체계적 문헌고찰, 연구부터 논문까지. Español: revisión de literatura, revisar artículo, enmendar mi artículo, escribir resumen, investigación a artículo. Also use for ARS aliases: /ars-plan, /ars-outline, /ars-abstract, /ars-lit-review, /ars-citation-check, /ars-disclosure, /ars-format-convert, /ars-3w, /ars-revision-coach, /ars-revision, /ars-reviewer, /ars-mark-read, /ars-unmark-read, /ars-cache-invalidate, /ars-rebuttal-audit, /ars-full. Prompts, references, templates, and contracts live under ars/.",
+                "description": "ARS-Codex research, writing, manuscript review, study screening, and experiments. Use for deep research, literature or systematic reviews, meta-analysis, research questions, drafts, revisions (edit part of my paper, 修改論文段落), roadmaps, abstracts, citations, integrity checks, peer review, research-to-paper. Screen records: sr-screener. Citation triggers: check citations, look over the refs, 檢查引用, 檢查參考文獻, 인용 확인, 인용 형식 검사. Korean: 논문 심사, 논문 수정, 초록 작성, 체계적 문헌고찰, 연구부터 논문까지. Español: revisión de literatura, revisar artículo, enmendar mi artículo, escribir resumen, investigación a artículo. Also use for ARS aliases: /ars-plan, /ars-outline, /ars-abstract, /ars-lit-review, /ars-citation-check, /ars-disclosure, /ars-format-convert, /ars-3w, /ars-revision-coach, /ars-revision, /ars-reviewer, /ars-mark-read, /ars-unmark-read, /ars-cache-invalidate, /ars-rebuttal-audit, /ars-full. Prompts, references, templates, and contracts live under ars/.",
                 "path": "plugins/ars-codex/skills/academic-research-suite"
               }
             ]
           },
-          "upstreamVersion": "3.24.6"
+          "upstreamVersion": "3.24.7"
         }
       ],
       "repository": "Imbad0202/academic-research-skills-codex",
       "family": "academic-research-skills",
       "license": "CC-BY-NC-4.0",
-      "sha": "834219b9975dc543da2a1ca9185e4664c07c6065",
-      "digest": "a0adff8ff108bdc3c6a52aa4bf6871a77cb4506625433c2c86e884444800fc4c",
-      "artifactHash": "ef4e46b590770ad73e3cac56256deca6a8e7df95e58b1e12705b1269b62c1576",
-      "distributionVersion": "0.1.4",
+      "sha": "39d047c8d671970c560029b7a4c8b69b75efc1ea",
+      "digest": "2cc612a0b37abd54f873bd0f187faf403420bb6346ea689b622d5d8565261a92",
+      "artifactHash": "7537980d164bb38142c4d8fc617a27acd07dd2bd18275f7b26ab36b6200f9ee9",
+      "distributionVersion": "0.1.5",
       "packagePath": "p/446dd741",
       "genericSkillName": "ars-codex-suite",
       "genericSkillPath": "p/446dd741",
@@ -7096,7 +7096,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "a3c2e7f1c6cf211765ab9b0603b1b64d44ed5884",
+        "commit": "23c3cdda4878b4ce82ea49d368dd5bdbb91d4650",
         "path": "p/446dd741"
       }
     },
@@ -7270,7 +7270,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "a3c2e7f1c6cf211765ab9b0603b1b64d44ed5884",
+        "commit": "23c3cdda4878b4ce82ea49d368dd5bdbb91d4650",
         "path": "p/cdf7f8f8"
       }
     },
@@ -7359,7 +7359,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "a3c2e7f1c6cf211765ab9b0603b1b64d44ed5884",
+        "commit": "23c3cdda4878b4ce82ea49d368dd5bdbb91d4650",
         "path": "p/adc452eb"
       }
     },
@@ -10203,7 +10203,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "a3c2e7f1c6cf211765ab9b0603b1b64d44ed5884",
+        "commit": "23c3cdda4878b4ce82ea49d368dd5bdbb91d4650",
         "path": "p/984b00ea"
       }
     },
@@ -14844,7 +14844,7 @@
       ],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "a3c2e7f1c6cf211765ab9b0603b1b64d44ed5884",
+        "commit": "23c3cdda4878b4ce82ea49d368dd5bdbb91d4650",
         "path": "p/33cb358c"
       }
     },
@@ -14931,7 +14931,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "a3c2e7f1c6cf211765ab9b0603b1b64d44ed5884",
+        "commit": "23c3cdda4878b4ce82ea49d368dd5bdbb91d4650",
         "path": "p/bd3aad02"
       }
     },
@@ -15051,7 +15051,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "a3c2e7f1c6cf211765ab9b0603b1b64d44ed5884",
+        "commit": "23c3cdda4878b4ce82ea49d368dd5bdbb91d4650",
         "path": "p/506547a8"
       }
     }

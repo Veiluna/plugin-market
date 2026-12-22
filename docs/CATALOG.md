@@ -9,7 +9,7 @@
 | ars-claude | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills/tree/8fe2f06ed7059b66aa07f40e0ecbfdfb4189dfbb) | 5 | unsupported | native | skills-only | skills-only | conditional | CC-BY-NC-4.0 |
 | codex-autoresearch | [leo-lilinxiao/codex-autoresearch](https://github.com/leo-lilinxiao/codex-autoresearch/tree/0089369d803a2f3fa2a804aaf854c194cbc00241) | 1 | skills-only | unsupported | unsupported | unsupported | unsupported | MIT |
 | academic-toolkit | [zLanqing/codex-claude-academic-skills](https://github.com/zLanqing/codex-claude-academic-skills/tree/7ed6377f0efb6a38951b48ef03b19d996e454b1f) | 3 | skills-only | skills-only | skills-only | skills-only | conditional | MIT |
-| ars-codex | [Imbad0202/academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex/tree/834219b9975dc543da2a1ca9185e4664c07c6065) | 1 | native | unsupported | unsupported | unsupported | conditional | CC-BY-NC-4.0 |
+| ars-codex | [Imbad0202/academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex/tree/39d047c8d671970c560029b7a4c8b69b75efc1ea) | 1 | native | unsupported | unsupported | unsupported | conditional | CC-BY-NC-4.0 |
 | live-session-fetcher | [Given-Dream/sciencedirect-live-session-fetcher](https://github.com/Given-Dream/sciencedirect-live-session-fetcher/tree/0a24d96b0044e0be03efa2f1daafa84f81a9ebb9) | 2 | skills-only | skills-only | skills-only | skills-only | unsupported | MIT |
 | literature-downloader | [Lucaswangzcx/literature-downloader-skill](https://github.com/Lucaswangzcx/literature-downloader-skill/tree/0e8f306fc5205fc90657fbd916a952fa9c9d773a) | 1 | skills-only | skills-only | skills-only | skills-only | conditional | MIT |
 | aris | [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/tree/444b81d177284fd763db28c91db8f297952b0915) | 88 | native | native | skills-only | skills-only | conditional | MIT |
@@ -104,9 +104,9 @@ Codex 原生、以可测指标驱动的自动实验与回退工作流。
 
 ARS 的独立 Codex 原生发行版，保留自己的版本与运行适配。
 
-- 上游版本：3.24.6；分发版本：0.1.4
+- 上游版本：3.24.7；分发版本：0.1.5
 - 原始技能数：1；通用安装提供一个保持原资源布局的套件入口。
-- 提交：834219b9975dc543da2a1ca9185e4664c07c6065
+- 提交：39d047c8d671970c560029b7a4c8b69b75efc1ea
 - 验证：structure-validated（实际客户端验证记录见 docs/VERIFICATION.md）
 - 通用入口名：ars-codex-suite；递归发现技能的客户端也可能列出原始子技能。
 - 发行家族：academic-research-skills，各发行版独立同步。
