@@ -40,9 +40,9 @@
     {
       "id": "ars-codex",
       "path": "p/446dd741",
-      "version": "0.1.4",
-      "upstreamCommit": "834219b9975dc543da2a1ca9185e4664c07c6065",
-      "artifactHash": "ef4e46b590770ad73e3cac56256deca6a8e7df95e58b1e12705b1269b62c1576"
+      "version": "0.1.5",
+      "upstreamCommit": "39d047c8d671970c560029b7a4c8b69b75efc1ea",
+      "artifactHash": "7537980d164bb38142c4d8fc617a27acd07dd2bd18275f7b26ab36b6200f9ee9"
     },
     {
       "id": "live-session-fetcher",
