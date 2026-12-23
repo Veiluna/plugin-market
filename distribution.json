@@ -61,9 +61,9 @@
     {
       "id": "aris",
       "path": "p/984b00ea",
-      "version": "0.1.24",
-      "upstreamCommit": "444b81d177284fd763db28c91db8f297952b0915",
-      "artifactHash": "f6e8271f7a4fb89bbca8f2ccf04dd5a8bef6999d29998fcda5611eae7bf7a744"
+      "version": "0.1.25",
+      "upstreamCommit": "0676e3dcb4aca51869181e518a7294d13e01d270",
+      "artifactHash": "993f7e1a869abb5dcb9be343dcddfb697459eb04d2afdd45e5a2f16591e33c4e"
     },
     {
       "id": "ai-research-skills",

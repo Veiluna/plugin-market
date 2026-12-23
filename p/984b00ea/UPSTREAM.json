@@ -2,10 +2,10 @@
   "sourceId": "aris",
   "packageId": "aris",
   "repository": "wanshuiyin/Auto-claude-code-research-in-sleep",
-  "commit": "444b81d177284fd763db28c91db8f297952b0915",
+  "commit": "0676e3dcb4aca51869181e518a7294d13e01d270",
   "license": "MIT",
   "upstreamVersion": null,
-  "distributionVersion": "0.1.24",
-  "digest": "72527f8bcba83759bac5d724b35d0272d50d7219d1cad8c03acb176dc9521332",
+  "distributionVersion": "0.1.25",
+  "digest": "91bf944b19d96fbc03bb68eaa0cb298e44dede388008e58c24388b1e442fb7cc",
   "adapterVersion": "7"
 }
