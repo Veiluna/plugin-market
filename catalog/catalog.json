@@ -15,14 +15,15 @@
       "repository": "Yuan1z0825/nature-skills",
       "license": "Apache-2.0",
       "sha": "f942db8a9035de88f9ee11528757be7a89d5826e",
-      "status": "ready"
+      "status": "ready",
+      "error": "No supported upstream manifest at ."
     },
     {
       "id": "ars-claude",
       "repository": "Imbad0202/academic-research-skills",
       "family": "academic-research-skills",
       "license": "CC-BY-NC-4.0",
-      "sha": "8fe2f06ed7059b66aa07f40e0ecbfdfb4189dfbb",
+      "sha": "0d9b09564fc85049a959973f3199411fadad7628",
       "status": "ready"
     },
     {
@@ -5594,7 +5595,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "bc580b27e4786cb1629178d42d6907529b36fabb",
+        "commit": "941d39fb1ec099eb83196b7db619c71ea9a77a35",
         "path": "p/8d81cc53"
       }
     },
@@ -6266,7 +6267,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "bc580b27e4786cb1629178d42d6907529b36fabb",
+        "commit": "941d39fb1ec099eb83196b7db619c71ea9a77a35",
         "path": "p/801a4087"
       }
     },
@@ -6279,7 +6280,7 @@
       "skills": [
         {
           "name": "academic-paper",
-          "description": "12-agent academic writing pipeline. 11 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure/rebuttal-audit). 6 paper types, 5 citation formats, bilingual abstracts, LaTeX/DOCX-via-Pandoc/PDF output. Style Calibration + Writing Quality Check + Anti-Patterns with IRON RULE markers. Triggers: write paper, academic paper, edit part of my paper, guide my paper, parse reviews, I got reviewer comments, revision roadmap, should we push back, conference rebuttal, grant panel response, audit my rebuttal, check my response draft, AI disclosure, check citations, citation check, check my references, verify references, look over the refs, 寫論文, 學術論文, 引導我寫論文, 審查意見, 我收到審查意見, 修訂路線圖, 評估回覆, 檢查引用, 引用檢查, 檢查參考文獻, 核對文獻, 논문 작성, 초록 작성, 논문 수정, 논문 계획을 도와줘, 심사 의견을 받았어, 심사 의견 반영, 답변서 점검, AI 사용 고지, 인용 확인, 인용 형식 검사, enmendar mi artículo, redactar artículo, guía mi artículo, analizar reseñas, auditar mi respuesta, verificar borrador de respuesta, verificar citas, divulgación de IA.",
+          "description": "12-agent academic writing pipeline. 11 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure/rebuttal-audit). 6 paper types, 5 citation formats, bilingual abstracts, LaTeX/DOCX-via-Pandoc/PDF output. Style Calibration + Writing Quality Check + Anti-Patterns. Triggers: write paper, academic paper, edit part of my paper, guide my paper, parse reviews, I got reviewer comments, revision roadmap, should we push back, conference rebuttal, grant panel response, audit my rebuttal, check my response draft, AI disclosure, check citations, citation check, check my references, verify references, look over the refs, 寫論文, 學術論文, 修改論文, 改論文的一段, 引導我寫論文, 審查意見, 我收到審查意見, 修訂路線圖, 評估回覆, 檢查引用, 引用檢查, 檢查參考文獻, 核對文獻, 논문 작성, 초록 작성, 논문 수정, 논문 계획을 도와줘, 심사 의견을 받았어, 심사 의견 반영, 답변서 점검, AI 사용 고지, 인용 확인, 인용 형식 검사, enmendar mi artículo, redactar artículo, guía mi artículo, analizar reseñas, auditar mi respuesta, verificar borrador de respuesta, verificar citas, divulgación de IA.",
           "path": "academic-paper"
         },
         {
@@ -6342,7 +6343,7 @@
         "claude-code": [
           {
             "name": "academic-paper",
-            "description": "12-agent academic writing pipeline. 11 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure/rebuttal-audit). 6 paper types, 5 citation formats, bilingual abstracts, LaTeX/DOCX-via-Pandoc/PDF output. Style Calibration + Writing Quality Check + Anti-Patterns with IRON RULE markers. Triggers: write paper, academic paper, edit part of my paper, guide my paper, parse reviews, I got reviewer comments, revision roadmap, should we push back, conference rebuttal, grant panel response, audit my rebuttal, check my response draft, AI disclosure, check citations, citation check, check my references, verify references, look over the refs, 寫論文, 學術論文, 引導我寫論文, 審查意見, 我收到審查意見, 修訂路線圖, 評估回覆, 檢查引用, 引用檢查, 檢查參考文獻, 核對文獻, 논문 작성, 초록 작성, 논문 수정, 논문 계획을 도와줘, 심사 의견을 받았어, 심사 의견 반영, 답변서 점검, AI 사용 고지, 인용 확인, 인용 형식 검사, enmendar mi artículo, redactar artículo, guía mi artículo, analizar reseñas, auditar mi respuesta, verificar borrador de respuesta, verificar citas, divulgación de IA.",
+            "description": "12-agent academic writing pipeline. 11 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure/rebuttal-audit). 6 paper types, 5 citation formats, bilingual abstracts, LaTeX/DOCX-via-Pandoc/PDF output. Style Calibration + Writing Quality Check + Anti-Patterns. Triggers: write paper, academic paper, edit part of my paper, guide my paper, parse reviews, I got reviewer comments, revision roadmap, should we push back, conference rebuttal, grant panel response, audit my rebuttal, check my response draft, AI disclosure, check citations, citation check, check my references, verify references, look over the refs, 寫論文, 學術論文, 修改論文, 改論文的一段, 引導我寫論文, 審查意見, 我收到審查意見, 修訂路線圖, 評估回覆, 檢查引用, 引用檢查, 檢查參考文獻, 核對文獻, 논문 작성, 초록 작성, 논문 수정, 논문 계획을 도와줘, 심사 의견을 받았어, 심사 의견 반영, 답변서 점검, AI 사용 고지, 인용 확인, 인용 형식 검사, enmendar mi artículo, redactar artículo, guía mi artículo, analizar reseñas, auditar mi respuesta, verificar borrador de respuesta, verificar citas, divulgación de IA.",
             "path": "academic-paper"
           },
           {
@@ -6378,7 +6379,7 @@
           "skills": [
             {
               "name": "academic-paper",
-              "description": "12-agent academic writing pipeline. 11 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure/rebuttal-audit). 6 paper types, 5 citation formats, bilingual abstracts, LaTeX/DOCX-via-Pandoc/PDF output. Style Calibration + Writing Quality Check + Anti-Patterns with IRON RULE markers. Triggers: write paper, academic paper, edit part of my paper, guide my paper, parse reviews, I got reviewer comments, revision roadmap, should we push back, conference rebuttal, grant panel response, audit my rebuttal, check my response draft, AI disclosure, check citations, citation check, check my references, verify references, look over the refs, 寫論文, 學術論文, 引導我寫論文, 審查意見, 我收到審查意見, 修訂路線圖, 評估回覆, 檢查引用, 引用檢查, 檢查參考文獻, 核對文獻, 논문 작성, 초록 작성, 논문 수정, 논문 계획을 도와줘, 심사 의견을 받았어, 심사 의견 반영, 답변서 점검, AI 사용 고지, 인용 확인, 인용 형식 검사, enmendar mi artículo, redactar artículo, guía mi artículo, analizar reseñas, auditar mi respuesta, verificar borrador de respuesta, verificar citas, divulgación de IA.",
+              "description": "12-agent academic writing pipeline. 11 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure/rebuttal-audit). 6 paper types, 5 citation formats, bilingual abstracts, LaTeX/DOCX-via-Pandoc/PDF output. Style Calibration + Writing Quality Check + Anti-Patterns. Triggers: write paper, academic paper, edit part of my paper, guide my paper, parse reviews, I got reviewer comments, revision roadmap, should we push back, conference rebuttal, grant panel response, audit my rebuttal, check my response draft, AI disclosure, check citations, citation check, check my references, verify references, look over the refs, 寫論文, 學術論文, 修改論文, 改論文的一段, 引導我寫論文, 審查意見, 我收到審查意見, 修訂路線圖, 評估回覆, 檢查引用, 引用檢查, 檢查參考文獻, 核對文獻, 논문 작성, 초록 작성, 논문 수정, 논문 계획을 도와줘, 심사 의견을 받았어, 심사 의견 반영, 답변서 점검, AI 사용 고지, 인용 확인, 인용 형식 검사, enmendar mi artículo, redactar artículo, guía mi artículo, analizar reseñas, auditar mi respuesta, verificar borrador de respuesta, verificar citas, divulgación de IA.",
               "path": "academic-paper"
             },
             {
@@ -6441,7 +6442,7 @@
             "claude-code": [
               {
                 "name": "academic-paper",
-                "description": "12-agent academic writing pipeline. 11 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure/rebuttal-audit). 6 paper types, 5 citation formats, bilingual abstracts, LaTeX/DOCX-via-Pandoc/PDF output. Style Calibration + Writing Quality Check + Anti-Patterns with IRON RULE markers. Triggers: write paper, academic paper, edit part of my paper, guide my paper, parse reviews, I got reviewer comments, revision roadmap, should we push back, conference rebuttal, grant panel response, audit my rebuttal, check my response draft, AI disclosure, check citations, citation check, check my references, verify references, look over the refs, 寫論文, 學術論文, 引導我寫論文, 審查意見, 我收到審查意見, 修訂路線圖, 評估回覆, 檢查引用, 引用檢查, 檢查參考文獻, 核對文獻, 논문 작성, 초록 작성, 논문 수정, 논문 계획을 도와줘, 심사 의견을 받았어, 심사 의견 반영, 답변서 점검, AI 사용 고지, 인용 확인, 인용 형식 검사, enmendar mi artículo, redactar artículo, guía mi artículo, analizar reseñas, auditar mi respuesta, verificar borrador de respuesta, verificar citas, divulgación de IA.",
+                "description": "12-agent academic writing pipeline. 11 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure/rebuttal-audit). 6 paper types, 5 citation formats, bilingual abstracts, LaTeX/DOCX-via-Pandoc/PDF output. Style Calibration + Writing Quality Check + Anti-Patterns. Triggers: write paper, academic paper, edit part of my paper, guide my paper, parse reviews, I got reviewer comments, revision roadmap, should we push back, conference rebuttal, grant panel response, audit my rebuttal, check my response draft, AI disclosure, check citations, citation check, check my references, verify references, look over the refs, 寫論文, 學術論文, 修改論文, 改論文的一段, 引導我寫論文, 審查意見, 我收到審查意見, 修訂路線圖, 評估回覆, 檢查引用, 引用檢查, 檢查參考文獻, 核對文獻, 논문 작성, 초록 작성, 논문 수정, 논문 계획을 도와줘, 심사 의견을 받았어, 심사 의견 반영, 답변서 점검, AI 사용 고지, 인용 확인, 인용 형식 검사, enmendar mi artículo, redactar artículo, guía mi artículo, analizar reseñas, auditar mi respuesta, verificar borrador de respuesta, verificar citas, divulgación de IA.",
                 "path": "academic-paper"
               },
               {
@@ -6472,10 +6473,10 @@
       "repository": "Imbad0202/academic-research-skills",
       "family": "academic-research-skills",
       "license": "CC-BY-NC-4.0",
-      "sha": "8fe2f06ed7059b66aa07f40e0ecbfdfb4189dfbb",
-      "digest": "31bf52aa463b044d7c8ad80b1d39a193f9a45a76ab1ad36d00a8f54e07b1d5bd",
-      "artifactHash": "1081c21af31ab74752e03858a064bc5fdf828d75292ee96189b13c982dae6b60",
-      "distributionVersion": "0.1.69",
+      "sha": "0d9b09564fc85049a959973f3199411fadad7628",
+      "digest": "03129bebe6a6c47529babf551732caba930e540c426d669e2a738972baf4d921",
+      "artifactHash": "c119acd2c122aa3c310c761f6c9f70c7cba339bb9410ea38140ad64f9dd4b6e6",
+      "distributionVersion": "0.1.70",
       "packagePath": "p/c0a5016e",
       "genericSkillName": "ars-claude-suite",
       "genericSkillPath": "p/c0a5016e",
@@ -6540,7 +6541,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "bc580b27e4786cb1629178d42d6907529b36fabb",
+        "commit": "941d39fb1ec099eb83196b7db619c71ea9a77a35",
         "path": "p/c0a5016e"
       }
     },
@@ -6637,7 +6638,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "bc580b27e4786cb1629178d42d6907529b36fabb",
+        "commit": "941d39fb1ec099eb83196b7db619c71ea9a77a35",
         "path": "p/8eb5d130"
       }
     },
@@ -6854,7 +6855,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "bc580b27e4786cb1629178d42d6907529b36fabb",
+        "commit": "941d39fb1ec099eb83196b7db619c71ea9a77a35",
         "path": "p/cb0ad27a"
       }
     },
@@ -7096,7 +7097,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "bc580b27e4786cb1629178d42d6907529b36fabb",
+        "commit": "941d39fb1ec099eb83196b7db619c71ea9a77a35",
         "path": "p/446dd741"
       }
     },
@@ -7270,7 +7271,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "bc580b27e4786cb1629178d42d6907529b36fabb",
+        "commit": "941d39fb1ec099eb83196b7db619c71ea9a77a35",
         "path": "p/cdf7f8f8"
       }
     },
@@ -7359,7 +7360,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "bc580b27e4786cb1629178d42d6907529b36fabb",
+        "commit": "941d39fb1ec099eb83196b7db619c71ea9a77a35",
         "path": "p/adc452eb"
       }
     },
@@ -10203,7 +10204,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "bc580b27e4786cb1629178d42d6907529b36fabb",
+        "commit": "941d39fb1ec099eb83196b7db619c71ea9a77a35",
         "path": "p/984b00ea"
       }
     },
@@ -14844,7 +14845,7 @@
       ],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "bc580b27e4786cb1629178d42d6907529b36fabb",
+        "commit": "941d39fb1ec099eb83196b7db619c71ea9a77a35",
         "path": "p/33cb358c"
       }
     },
@@ -14931,7 +14932,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "bc580b27e4786cb1629178d42d6907529b36fabb",
+        "commit": "941d39fb1ec099eb83196b7db619c71ea9a77a35",
         "path": "p/bd3aad02"
       }
     },
@@ -15051,7 +15052,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "bc580b27e4786cb1629178d42d6907529b36fabb",
+        "commit": "941d39fb1ec099eb83196b7db619c71ea9a77a35",
         "path": "p/506547a8"
       }
     }
