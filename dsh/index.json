@@ -1578,7 +1578,7 @@
       "title": "Auto-claude-code-research-in-sleep",
       "description": "ARIS 文献、实验、论文写作与跨模型评审套件。",
       "author": "wanshuiyin",
-      "homepage": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/tree/444b81d177284fd763db28c91db8f297952b0915",
+      "homepage": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/tree/0676e3dcb4aca51869181e518a7294d13e01d270",
       "repository": {
         "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep"
       },
@@ -1850,6 +1850,19 @@
             "type": "git",
             "url": "https://github.com/Veiluna/plugin-market",
             "commit": "fbb73643ff7b5fe5183dfe1c804ad0fadcb2fb8e",
+            "path": "p/984b00ea"
+          },
+          "engines": {
+            "dsh": "^0.2.1-rc.5"
+          }
+        },
+        {
+          "version": "0.1.25",
+          "publishTimestamp": 1798046205,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Veiluna/plugin-market",
+            "commit": "7b940987a90f423a5e8c246bfa0521fb2fa9c0e4",
             "path": "p/984b00ea"
           },
           "engines": {
