@@ -2,7 +2,7 @@
 
 ARS 的独立 Codex 原生发行版，保留自己的版本与运行适配。
 
-上游提交：39d047c8d671970c560029b7a4c8b69b75efc1ea
+上游提交：2eb5af7dccefe0aa272eb2968ad7ebbf0ba7a8d5
 原始资源与许可证位于 ./upstream/。
 DSH 封装仅挂载 Skills，不修改模型、授权或运行配置。
 通用套件入口：ars-codex-suite
