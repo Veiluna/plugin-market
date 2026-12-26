@@ -19,9 +19,9 @@
     {
       "id": "ars-claude",
       "path": "p/c0a5016e",
-      "version": "0.1.76",
-      "upstreamCommit": "22623f0d5636759359528329d036a53e3dab0080",
-      "artifactHash": "92e555218e52b9ac0c00ae14e17b3eb8865404dcd1fadcb27508a586b12c4b30"
+      "version": "0.1.77",
+      "upstreamCommit": "8c6cf29b929bc714c94248b74abc3a10d5bb28b7",
+      "artifactHash": "78a11472a7ec1e1fa2587b95b3c5e9a727fe8454f8c09c7d4cd03cd51179fb8a"
     },
     {
       "id": "codex-autoresearch",
@@ -40,9 +40,9 @@
     {
       "id": "ars-codex",
       "path": "p/446dd741",
-      "version": "0.1.6",
-      "upstreamCommit": "2eb5af7dccefe0aa272eb2968ad7ebbf0ba7a8d5",
-      "artifactHash": "5a966e79fcde9b7c8753edcd6b4ca4cf8e55838de28886338b8f7083fbcda5ba"
+      "version": "0.1.7",
+      "upstreamCommit": "f869e0a416b238f6a91a78d2f8f6c4136ebccc57",
+      "artifactHash": "3878bcf09aad3ab494cc7a249e5b2b4eafbf2f5ab0ad87cb4661013a5dee1650"
     },
     {
       "id": "live-session-fetcher",
