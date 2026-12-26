@@ -594,7 +594,7 @@
       "title": "academic-research-skills",
       "description": "ARS 的 Claude Code 原生科研、写作、评审与修订流水线。",
       "author": "Imbad0202",
-      "homepage": "https://github.com/Imbad0202/academic-research-skills/tree/22623f0d5636759359528329d036a53e3dab0080",
+      "homepage": "https://github.com/Imbad0202/academic-research-skills/tree/8c6cf29b929bc714c94248b74abc3a10d5bb28b7",
       "repository": {
         "url": "https://github.com/Imbad0202/academic-research-skills"
       },
@@ -1529,6 +1529,19 @@
             "type": "git",
             "url": "https://github.com/Veiluna/plugin-market",
             "commit": "63b57f4da797bc77c29da77012d865b8f80f7fc4",
+            "path": "p/c0a5016e"
+          },
+          "engines": {
+            "dsh": "^0.2.1-rc.5"
+          }
+        },
+        {
+          "version": "0.1.77",
+          "publishTimestamp": 1798279089,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Veiluna/plugin-market",
+            "commit": "f883925adfca0cba4e5a9b505f15ed3efffcb860",
             "path": "p/c0a5016e"
           },
           "engines": {
