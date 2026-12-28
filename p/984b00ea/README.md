@@ -2,7 +2,7 @@
 
 ARIS 文献、实验、论文写作与跨模型评审套件。
 
-上游提交：d2d74840ad3f5937f4c7b0a16492a1438b5d6a49
+上游提交：aea9bbd1df13ca4776b41e29176ac5ce04b25dd5
 原始资源与许可证位于 ./upstream/。
 DSH 封装仅挂载 Skills，不修改模型、授权或运行配置。
 通用套件入口：aris-suite
