@@ -11,7 +11,7 @@
       "title": "scientific-agent-skills",
       "description": "生物、化学、医学、数据分析与科学写作技能库。",
       "author": "K-Dense-AI",
-      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/e4e38c16181e688f379e7fbe287a9fae882b447d",
+      "homepage": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/cf1d86a151032053f89089b79f24642240b754cb",
       "repository": {
         "url": "https://github.com/K-Dense-AI/scientific-agent-skills"
       },
@@ -153,6 +153,19 @@
             "type": "git",
             "url": "https://github.com/Veiluna/plugin-market",
             "commit": "4e369072e9613415c6fdf6b987e5c0dd068c3385",
+            "path": "p/8d81cc53"
+          },
+          "engines": {
+            "dsh": "^0.2.1-rc.5"
+          }
+        },
+        {
+          "version": "0.1.15",
+          "publishTimestamp": 1798480127,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Veiluna/plugin-market",
+            "commit": "42052e0796ad47fc24ac9d35be30ed52fca11ca6",
             "path": "p/8d81cc53"
           },
           "engines": {
@@ -594,7 +607,7 @@
       "title": "academic-research-skills",
       "description": "ARS 的 Claude Code 原生科研、写作、评审与修订流水线。",
       "author": "Imbad0202",
-      "homepage": "https://github.com/Imbad0202/academic-research-skills/tree/5eb1e98ca6b98bbf47069ef25896ec1c675ea070",
+      "homepage": "https://github.com/Imbad0202/academic-research-skills/tree/48e8cea942ecc16f236aff261e5f7b118f1b88c9",
       "repository": {
         "url": "https://github.com/Imbad0202/academic-research-skills"
       },
@@ -1560,6 +1573,19 @@
           "engines": {
             "dsh": "^0.2.1-rc.5"
           }
+        },
+        {
+          "version": "0.1.79",
+          "publishTimestamp": 1798480127,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Veiluna/plugin-market",
+            "commit": "42052e0796ad47fc24ac9d35be30ed52fca11ca6",
+            "path": "p/c0a5016e"
+          },
+          "engines": {
+            "dsh": "^0.2.1-rc.5"
+          }
         }
       ]
     },
@@ -1682,7 +1708,7 @@
       "title": "Auto-claude-code-research-in-sleep",
       "description": "ARIS 文献、实验、论文写作与跨模型评审套件。",
       "author": "wanshuiyin",
-      "homepage": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/tree/d2d74840ad3f5937f4c7b0a16492a1438b5d6a49",
+      "homepage": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/tree/aea9bbd1df13ca4776b41e29176ac5ce04b25dd5",
       "repository": {
         "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep"
       },
@@ -1980,6 +2006,19 @@
             "type": "git",
             "url": "https://github.com/Veiluna/plugin-market",
             "commit": "5ce38ee3a2f2236bc21b2a01e9109f5d70184c32",
+            "path": "p/984b00ea"
+          },
+          "engines": {
+            "dsh": "^0.2.1-rc.5"
+          }
+        },
+        {
+          "version": "0.1.27",
+          "publishTimestamp": 1798480127,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Veiluna/plugin-market",
+            "commit": "42052e0796ad47fc24ac9d35be30ed52fca11ca6",
             "path": "p/984b00ea"
           },
           "engines": {

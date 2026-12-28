@@ -4,15 +4,15 @@
 
 | 仓库入口 ID | 上游仓库 | Skills | Codex | Claude Code | Cursor | DSH | 云端 | 授权 |
 | --- | --- | ---: | --- | --- | --- | --- | --- | --- |
-| scientific-agent-skills | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills/tree/e4e38c16181e688f379e7fbe287a9fae882b447d) | 177 | native | skills-only | skills-only | skills-only | conditional | MIT |
+| scientific-agent-skills | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills/tree/cf1d86a151032053f89089b79f24642240b754cb) | 177 | native | skills-only | skills-only | skills-only | conditional | MIT |
 | nature-skills | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills/tree/f942db8a9035de88f9ee11528757be7a89d5826e) | 25 | native | skills-only | skills-only | skills-only | conditional | Apache-2.0 |
-| ars-claude | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills/tree/5eb1e98ca6b98bbf47069ef25896ec1c675ea070) | 5 | unsupported | native | skills-only | skills-only | conditional | CC-BY-NC-4.0 |
+| ars-claude | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills/tree/48e8cea942ecc16f236aff261e5f7b118f1b88c9) | 5 | unsupported | native | skills-only | skills-only | conditional | CC-BY-NC-4.0 |
 | codex-autoresearch | [leo-lilinxiao/codex-autoresearch](https://github.com/leo-lilinxiao/codex-autoresearch/tree/0089369d803a2f3fa2a804aaf854c194cbc00241) | 1 | skills-only | unsupported | unsupported | unsupported | unsupported | MIT |
 | academic-toolkit | [zLanqing/codex-claude-academic-skills](https://github.com/zLanqing/codex-claude-academic-skills/tree/7ed6377f0efb6a38951b48ef03b19d996e454b1f) | 3 | skills-only | skills-only | skills-only | skills-only | conditional | MIT |
 | ars-codex | [Imbad0202/academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex/tree/f869e0a416b238f6a91a78d2f8f6c4136ebccc57) | 1 | native | unsupported | unsupported | unsupported | conditional | CC-BY-NC-4.0 |
 | live-session-fetcher | [Given-Dream/sciencedirect-live-session-fetcher](https://github.com/Given-Dream/sciencedirect-live-session-fetcher/tree/0a24d96b0044e0be03efa2f1daafa84f81a9ebb9) | 2 | skills-only | skills-only | skills-only | skills-only | unsupported | MIT |
 | literature-downloader | [Lucaswangzcx/literature-downloader-skill](https://github.com/Lucaswangzcx/literature-downloader-skill/tree/0e8f306fc5205fc90657fbd916a952fa9c9d773a) | 1 | skills-only | skills-only | skills-only | skills-only | conditional | MIT |
-| aris | [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/tree/d2d74840ad3f5937f4c7b0a16492a1438b5d6a49) | 88 | native | native | skills-only | skills-only | conditional | MIT |
+| aris | [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/tree/aea9bbd1df13ca4776b41e29176ac5ce04b25dd5) | 88 | native | native | skills-only | skills-only | conditional | MIT |
 | ai-research-skills | [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs/tree/773a52944ba4747a18bd4ae9ade53fff041adcbc) | 96 | skills-only | skills-only | skills-only | skills-only | conditional | MIT |
 | research-paper-writing | [Master-cai/Research-Paper-Writing-Skills](https://github.com/Master-cai/Research-Paper-Writing-Skills/tree/77e7c2c1ba06f7d71844873147665437a03aac1b) | 1 | skills-only | skills-only | skills-only | skills-only | supported | MIT |
 | latex-arxiv | [appautomaton/latex-arxiv-SKILL](https://github.com/appautomaton/latex-arxiv-SKILL/tree/b5b058350796bd6c9df7725a5d2e1607a9d45b2a) | 4 | skills-only | skills-only | skills-only | skills-only | conditional | MIT |
@@ -23,9 +23,9 @@
 
 生物、化学、医学、数据分析与科学写作技能库。
 
-- 上游版本：2.72.0；分发版本：0.1.14
+- 上游版本：2.72.0；分发版本：0.1.15
 - 原始技能数：177；通用安装提供一个保持原资源布局的套件入口。
-- 提交：e4e38c16181e688f379e7fbe287a9fae882b447d
+- 提交：cf1d86a151032053f89089b79f24642240b754cb
 - 验证：structure-validated（实际客户端验证记录见 docs/VERIFICATION.md）
 - 通用入口名：scientific-agent-skills-suite；递归发现技能的客户端也可能列出原始子技能。
 - 按具体技能安装 Python 依赖或配置外部服务
@@ -50,9 +50,9 @@
 
 ARS 的 Claude Code 原生科研、写作、评审与修订流水线。
 
-- 上游版本：3.24.7；分发版本：0.1.78
+- 上游版本：3.24.7；分发版本：0.1.79
 - 原始技能数：5；通用安装提供一个保持原资源布局的套件入口。
-- 提交：5eb1e98ca6b98bbf47069ef25896ec1c675ea070
+- 提交：48e8cea942ecc16f236aff261e5f7b118f1b88c9
 - 验证：structure-validated（实际客户端验证记录见 docs/VERIFICATION.md）
 - 通用入口名：ars-claude-suite；递归发现技能的客户端也可能列出原始子技能。
 - 发行家族：academic-research-skills，各发行版独立同步。
@@ -152,9 +152,9 @@ ARS 的独立 Codex 原生发行版，保留自己的版本与运行适配。
 
 ARIS 文献、实验、论文写作与跨模型评审套件。
 
-- 上游版本：未声明；分发版本：0.1.26
+- 上游版本：未声明；分发版本：0.1.27
 - 原始技能数：88；通用安装提供一个保持原资源布局的套件入口。
-- 提交：d2d74840ad3f5937f4c7b0a16492a1438b5d6a49
+- 提交：aea9bbd1df13ca4776b41e29176ac5ce04b25dd5
 - 验证：structure-validated（实际客户端验证记录见 docs/VERIFICATION.md）
 - 通用入口名：aris-suite；递归发现技能的客户端也可能列出原始子技能。
 - 完整工作流需执行上游 setup 并配置评审器或跨模型集成
