@@ -66,7 +66,7 @@
       "id": "aris",
       "repository": "wanshuiyin/Auto-claude-code-research-in-sleep",
       "license": "MIT",
-      "sha": "aea9bbd1df13ca4776b41e29176ac5ce04b25dd5",
+      "sha": "8233d9718d90f6a6a72c8e73a8776973c4fed56a",
       "status": "ready"
     },
     {
@@ -5595,7 +5595,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "2bbfa9234f57acae8f184c4bf530c65f11a89c6a",
+        "commit": "16e98710db262a73c3c7d26c46c267320bdd1f73",
         "path": "p/8d81cc53"
       }
     },
@@ -6267,7 +6267,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "2bbfa9234f57acae8f184c4bf530c65f11a89c6a",
+        "commit": "16e98710db262a73c3c7d26c46c267320bdd1f73",
         "path": "p/801a4087"
       }
     },
@@ -6541,7 +6541,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "2bbfa9234f57acae8f184c4bf530c65f11a89c6a",
+        "commit": "16e98710db262a73c3c7d26c46c267320bdd1f73",
         "path": "p/c0a5016e"
       }
     },
@@ -6638,7 +6638,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "2bbfa9234f57acae8f184c4bf530c65f11a89c6a",
+        "commit": "16e98710db262a73c3c7d26c46c267320bdd1f73",
         "path": "p/8eb5d130"
       }
     },
@@ -6855,7 +6855,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "2bbfa9234f57acae8f184c4bf530c65f11a89c6a",
+        "commit": "16e98710db262a73c3c7d26c46c267320bdd1f73",
         "path": "p/cb0ad27a"
       }
     },
@@ -7097,7 +7097,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "2bbfa9234f57acae8f184c4bf530c65f11a89c6a",
+        "commit": "16e98710db262a73c3c7d26c46c267320bdd1f73",
         "path": "p/446dd741"
       }
     },
@@ -7271,7 +7271,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "2bbfa9234f57acae8f184c4bf530c65f11a89c6a",
+        "commit": "16e98710db262a73c3c7d26c46c267320bdd1f73",
         "path": "p/cdf7f8f8"
       }
     },
@@ -7360,7 +7360,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "2bbfa9234f57acae8f184c4bf530c65f11a89c6a",
+        "commit": "16e98710db262a73c3c7d26c46c267320bdd1f73",
         "path": "p/adc452eb"
       }
     },
@@ -10141,10 +10141,10 @@
       ],
       "repository": "wanshuiyin/Auto-claude-code-research-in-sleep",
       "license": "MIT",
-      "sha": "aea9bbd1df13ca4776b41e29176ac5ce04b25dd5",
-      "digest": "2be81f06f15440513b397364866243a5705bb3e8d5848f0f23b52cade20cb7aa",
-      "artifactHash": "cfce289d246028e0cf9dc97ad9ead3d0fe46ee57bdd9e0c0c1969d0accbfee2c",
-      "distributionVersion": "0.1.27",
+      "sha": "8233d9718d90f6a6a72c8e73a8776973c4fed56a",
+      "digest": "1f3e41a9b90cb4b7920d866f2d923f6a362668f3ce4036b8f8cce126a852052d",
+      "artifactHash": "23cca159f16bf4eb88e4d1f8b1c695780288d9ce44bcd9cf2a421271058c5e49",
+      "distributionVersion": "0.1.28",
       "packagePath": "p/984b00ea",
       "genericSkillName": "aris-suite",
       "genericSkillPath": "p/984b00ea",
@@ -10204,7 +10204,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "2bbfa9234f57acae8f184c4bf530c65f11a89c6a",
+        "commit": "16e98710db262a73c3c7d26c46c267320bdd1f73",
         "path": "p/984b00ea"
       }
     },
@@ -14845,7 +14845,7 @@
       ],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "2bbfa9234f57acae8f184c4bf530c65f11a89c6a",
+        "commit": "16e98710db262a73c3c7d26c46c267320bdd1f73",
         "path": "p/33cb358c"
       }
     },
@@ -14932,7 +14932,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "2bbfa9234f57acae8f184c4bf530c65f11a89c6a",
+        "commit": "16e98710db262a73c3c7d26c46c267320bdd1f73",
         "path": "p/bd3aad02"
       }
     },
@@ -15052,7 +15052,7 @@
       "knownIssues": [],
       "distribution": {
         "repository": "Veiluna/plugin-market",
-        "commit": "2bbfa9234f57acae8f184c4bf530c65f11a89c6a",
+        "commit": "16e98710db262a73c3c7d26c46c267320bdd1f73",
         "path": "p/506547a8"
       }
     }
