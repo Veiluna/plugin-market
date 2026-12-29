@@ -12,7 +12,7 @@ Resolve resources relative to that original skill file. The upstream directory l
 Host-specific hooks, commands, MCP servers, subagents, and local browser sessions are prerequisites, not capabilities installed by this router.
 Use absolute paths to packaged helper scripts. Do not confuse the upstream resource directory with the user project or output directory.
 
-Source: https://github.com/Imbad0202/academic-research-skills/tree/1e436af746485f387f0cef4c62084e450c8c23ab
+Source: https://github.com/Imbad0202/academic-research-skills/tree/11d397b1ef21458dd0fe1cd8a16ebda654fd701e
 License: CC-BY-NC-4.0
 
 ## Skills
