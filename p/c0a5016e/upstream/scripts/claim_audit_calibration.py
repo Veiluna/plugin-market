@@ -128,6 +128,23 @@ def _validate_centrality_fields(idx: int, tup: dict[str, Any], *, rule: str = ""
         )
 
 
+def _validate_anchor_none_judgment(
+    idx: int, tup: dict[str, Any], expected: Any, *, rule: str = ""
+) -> None:
+    """Reject verdicts an anchor-kind-``none`` item can never carry (#1184 item 65).
+
+    With no anchor there is nothing retrieved to judge support against, so
+    RETRIEVAL_FAILED is the only possible expected_judgment. ``anchor: null``
+    is a different shape and stays valid; constraint tuples never call this.
+    """
+    anchor = tup.get("anchor")
+    if isinstance(anchor, dict) and anchor.get("kind") == "none" and expected != "RETRIEVAL_FAILED":
+        raise GoldSetValidationError(
+            f"tuple {idx}: anchor kind 'none' requires "
+            f"expected_judgment='RETRIEVAL_FAILED', got {expected!r}{rule}"
+        )
+
+
 def validate_gold_set(tuples: list[dict[str, Any]]) -> None:
     """Validate the gold set per spec §7.7 rules (a)..(d) + rule (e) (#355).
 
@@ -157,6 +174,7 @@ def validate_gold_set(tuples: list[dict[str, Any]]) -> None:
                         f"tuple {idx}: alignment tuple must not carry "
                         f"constraint field {forbidden!r} (rule (b))"
                     )
+            _validate_anchor_none_judgment(idx, tup, expected, rule=" (rule (b))")
             # Rule (e): a PARTIAL fixture must declare non-empty expected_sub_claims;
             # without them `_breakdown_covers_expected` early-returns True and the
             # #213 atomic-decomposition subset metric is silently bypassed.
@@ -427,8 +445,8 @@ def run_calibration(
             judge_kwargs: dict[str, Any] = {
                 "claim_text": tup["claim_text"],
                 "retrieved_excerpt": tup.get("ref_text_excerpt"),
-                "anchor_kind": tup.get("anchor", {}).get("kind"),
-                "anchor_value": tup.get("anchor", {}).get("value"),
+                "anchor_kind": (tup.get("anchor") or {}).get("kind"),
+                "anchor_value": (tup.get("anchor") or {}).get("value"),
                 "active_constraints": [],
                 "judge_model": "calibration-stub",
             }
@@ -483,8 +501,8 @@ def run_calibration(
             response = judge_fn(
                 claim_text=tup["claim_text"],
                 retrieved_excerpt=tup.get("ref_text_excerpt"),
-                anchor_kind=tup.get("anchor", {}).get("kind"),
-                anchor_value=tup.get("anchor", {}).get("value"),
+                anchor_kind=(tup.get("anchor") or {}).get("kind"),
+                anchor_value=(tup.get("anchor") or {}).get("value"),
                 active_constraints=[
                     {
                         "constraint_id": constraint_id,
@@ -721,6 +739,7 @@ def validate_centrality_gold_set(tuples: list[dict[str, Any]]) -> None:
                 f"tuple {idx}: invalid expected_judgment {expected!r}; "
                 f"must be one of {sorted(ALIGNMENT_JUDGMENTS)}"
             )
+        _validate_anchor_none_judgment(idx, tup, expected)
         _validate_centrality_fields(idx, tup)
         if tup["expected_centrality"] is not None:
             seen_labels.add(tup["expected_centrality"])
