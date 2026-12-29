@@ -2,7 +2,7 @@
 
 ARS 的 Claude Code 原生科研、写作、评审与修订流水线。
 
-上游提交：48e8cea942ecc16f236aff261e5f7b118f1b88c9
+上游提交：d6dd43153fb7540e4b141083332ab8de115af928
 原始资源与许可证位于 ./upstream/。
 DSH 封装仅挂载 Skills，不修改模型、授权或运行配置。
 通用套件入口：ars-claude-suite
