@@ -12,7 +12,7 @@ Resolve resources relative to that original skill file. The upstream directory l
 Host-specific hooks, commands, MCP servers, subagents, and local browser sessions are prerequisites, not capabilities installed by this router.
 Use absolute paths to packaged helper scripts. Do not confuse the upstream resource directory with the user project or output directory.
 
-Source: https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/tree/aea9bbd1df13ca4776b41e29176ac5ce04b25dd5
+Source: https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/tree/8233d9718d90f6a6a72c8e73a8776973c4fed56a
 License: MIT
 
 ## Skills
