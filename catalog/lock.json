@@ -5510,7 +5510,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "39421435c36503548a75f08ebe713312fa633d3c",
+            "commit": "17e05325f1bfad449cc7812e1fe4e592b6bd1086",
             "path": "p/8d81cc53"
           }
         }
@@ -6190,7 +6190,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "39421435c36503548a75f08ebe713312fa633d3c",
+            "commit": "17e05325f1bfad449cc7812e1fe4e592b6bd1086",
             "path": "p/801a4087"
           }
         }
@@ -6199,7 +6199,7 @@
     "ars-claude": {
       "repository": "Imbad0202/academic-research-skills",
       "branch": "main",
-      "sha": "11d397b1ef21458dd0fe1cd8a16ebda654fd701e",
+      "sha": "a175e2ff991ddb7658b1210760de81b745c37d43",
       "definitionDigest": "91f00348f68d64428c5352f4a341d5a080ed29496d637351b1d07ff085d80b7b",
       "packages": [
         {
@@ -6404,10 +6404,10 @@
           "repository": "Imbad0202/academic-research-skills",
           "family": "academic-research-skills",
           "license": "CC-BY-NC-4.0",
-          "sha": "11d397b1ef21458dd0fe1cd8a16ebda654fd701e",
-          "digest": "dfcea5ef21bacb1d5794a1341190bb3aae370bf63e9ee17285bfb42d0e673557",
-          "artifactHash": "607a81d64b0bd0fc4acae3f601374a5efb6ed4a97d96c815963bbed8e9090773",
-          "distributionVersion": "0.1.82",
+          "sha": "a175e2ff991ddb7658b1210760de81b745c37d43",
+          "digest": "820b9702ff8741ec8bfede08648803415ba16c7383c9636da6888a3ae66541b3",
+          "artifactHash": "95feb9a57f2512be9efd9ae81ec8cb73ba3029127696bcb823c4cfcd1f726392",
+          "distributionVersion": "0.1.83",
           "packagePath": "p/c0a5016e",
           "genericSkillName": "ars-claude-suite",
           "genericSkillPath": "p/c0a5016e",
@@ -6472,7 +6472,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "39421435c36503548a75f08ebe713312fa633d3c",
+            "commit": "17e05325f1bfad449cc7812e1fe4e592b6bd1086",
             "path": "p/c0a5016e"
           }
         }
@@ -6577,7 +6577,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "39421435c36503548a75f08ebe713312fa633d3c",
+            "commit": "17e05325f1bfad449cc7812e1fe4e592b6bd1086",
             "path": "p/8eb5d130"
           }
         }
@@ -6802,7 +6802,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "39421435c36503548a75f08ebe713312fa633d3c",
+            "commit": "17e05325f1bfad449cc7812e1fe4e592b6bd1086",
             "path": "p/cb0ad27a"
           }
         }
@@ -7052,7 +7052,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "39421435c36503548a75f08ebe713312fa633d3c",
+            "commit": "17e05325f1bfad449cc7812e1fe4e592b6bd1086",
             "path": "p/446dd741"
           }
         }
@@ -7234,7 +7234,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "39421435c36503548a75f08ebe713312fa633d3c",
+            "commit": "17e05325f1bfad449cc7812e1fe4e592b6bd1086",
             "path": "p/cdf7f8f8"
           }
         }
@@ -7331,7 +7331,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "39421435c36503548a75f08ebe713312fa633d3c",
+            "commit": "17e05325f1bfad449cc7812e1fe4e592b6bd1086",
             "path": "p/adc452eb"
           }
         }
@@ -7340,7 +7340,7 @@
     "aris": {
       "repository": "wanshuiyin/Auto-claude-code-research-in-sleep",
       "branch": "main",
-      "sha": "8233d9718d90f6a6a72c8e73a8776973c4fed56a",
+      "sha": "b714554a638e76a2c7eec8017adcfb0007e0f7b0",
       "definitionDigest": "a93a92104890816ffbeef9edceda63937ff16304ae63dc089e8fba0257563cf6",
       "packages": [
         {
@@ -7384,11 +7384,6 @@
               "name": "auto-review-loop-llm",
               "description": "Autonomous research review loop using any OpenAI-compatible LLM API. Configure via llm-chat MCP server or environment variables. Trigger with \"auto review loop llm\" or \"llm review\".",
               "path": "skills/auto-review-loop-llm"
-            },
-            {
-              "name": "auto-review-loop-minimax",
-              "description": "Autonomous multi-round research review loop using MiniMax API. Use when you want to use MiniMax instead of Codex MCP for external review. Trigger with \"auto review loop minimax\" or \"minimax review\".",
-              "path": "skills/auto-review-loop-minimax"
             },
             {
               "name": "citation-audit",
@@ -7474,11 +7469,6 @@
               "name": "formula-derivation",
               "description": "Structures and derives research formulas when the user wants to 推导公式, build a theory line, organize assumptions, turn scattered equations into a coherent derivation, or rewrite theory notes into a paper-ready formula document. Use when the derivation target is not yet fully fixed, the main object still needs to be chosen, or the user needs a coherent derivation package rather than a finished theorem proof.",
               "path": "skills/formula-derivation"
-            },
-            {
-              "name": "gemini-search",
-              "description": "Search research papers via Gemini for broad literature discovery. Use when user says \"gemini search\", \"gemini papers\", \"search with gemini\", or wants AI-powered literature discovery beyond arXiv/Semantic Scholar indexes.",
-              "path": "skills/gemini-search"
             },
             {
               "name": "grant-proposal",
@@ -7599,11 +7589,6 @@
               "name": "paper-plan",
               "description": "Generate a structured paper outline from review conclusions and experiment results. Use when user says \"写大纲\", \"paper outline\", \"plan the paper\", \"论文规划\", or wants to create a paper plan before writing.",
               "path": "skills/paper-plan"
-            },
-            {
-              "name": "paper-poster",
-              "description": "DEPRECATED — superseded by /paper-poster-html. Kept only as a redirect for muscle memory; do not use for new posters.",
-              "path": "skills/paper-poster"
             },
             {
               "name": "paper-poster-html",
@@ -7881,11 +7866,6 @@
                 "path": "skills/skills-codex/auto-review-loop-llm"
               },
               {
-                "name": "auto-review-loop-minimax",
-                "description": "Autonomous multi-round research review loop using MiniMax API. Use when you want to use MiniMax instead of Codex MCP for external review. Trigger with \"auto review loop minimax\" or \"minimax review\".",
-                "path": "skills/skills-codex/auto-review-loop-minimax"
-              },
-              {
                 "name": "citation-audit",
                 "description": "Zero-context verification that every bibliographic entry in the paper is real, correctly attributed, and used in a context the cited paper actually supports — catching hallucinated authors, wrong years, fabricated venues, version mismatches, and wrong-context citations. Use when user says \"审查引用\", \"check citations\", \"citation audit\", \"verify references\", \"引用核对\", or before submission to ensure bibliography integrity.",
                 "path": "skills/skills-codex/citation-audit"
@@ -7969,11 +7949,6 @@
                 "name": "formula-derivation",
                 "description": "Structures and derives research formulas when the user wants to 推导公式, build a theory line, organize assumptions, turn scattered equations into a coherent derivation, or rewrite theory notes into a paper-ready formula document. Use when the derivation target is not yet fully fixed, the main object still needs to be chosen, or the user needs a coherent derivation package rather than a finished theorem proof.",
                 "path": "skills/skills-codex/formula-derivation"
-              },
-              {
-                "name": "gemini-search",
-                "description": "Search research papers via Gemini for broad literature discovery. Use when user says \"gemini search\", \"gemini papers\", \"search with gemini\", or wants AI-powered literature discovery beyond arXiv/Semantic Scholar indexes.",
-                "path": "skills/skills-codex/gemini-search"
               },
               {
                 "name": "grant-proposal",
@@ -8094,11 +8069,6 @@
                 "name": "paper-plan",
                 "description": "Generate a structured paper outline from review conclusions and experiment results. Use when user says \\\"写大纲\\\", \\\"paper outline\\\", \\\"plan the paper\\\", \\\"论文规划\\\", or wants to create a paper plan before writing.",
                 "path": "skills/skills-codex/paper-plan"
-              },
-              {
-                "name": "paper-poster",
-                "description": "DEPRECATED — superseded by /paper-poster-html. Kept only as a redirect for muscle memory; do not use for new posters.",
-                "path": "skills/skills-codex/paper-poster"
               },
               {
                 "name": "paper-poster-html",
@@ -8323,11 +8293,6 @@
                 "path": "skills/auto-review-loop-llm"
               },
               {
-                "name": "auto-review-loop-minimax",
-                "description": "Autonomous multi-round research review loop using MiniMax API. Use when you want to use MiniMax instead of Codex MCP for external review. Trigger with \"auto review loop minimax\" or \"minimax review\".",
-                "path": "skills/auto-review-loop-minimax"
-              },
-              {
                 "name": "citation-audit",
                 "description": "Zero-context verification that every bibliographic entry in the paper is real, correctly attributed, and used in a context the cited paper actually supports — catching hallucinated authors, wrong years, fabricated venues, version mismatches, and wrong-context citations. Use when user says \"审查引用\", \"check citations\", \"citation audit\", \"verify references\", \"引用核对\", or before submission to ensure bibliography integrity.",
                 "path": "skills/citation-audit"
@@ -8411,11 +8376,6 @@
                 "name": "formula-derivation",
                 "description": "Structures and derives research formulas when the user wants to 推导公式, build a theory line, organize assumptions, turn scattered equations into a coherent derivation, or rewrite theory notes into a paper-ready formula document. Use when the derivation target is not yet fully fixed, the main object still needs to be chosen, or the user needs a coherent derivation package rather than a finished theorem proof.",
                 "path": "skills/formula-derivation"
-              },
-              {
-                "name": "gemini-search",
-                "description": "Search research papers via Gemini for broad literature discovery. Use when user says \"gemini search\", \"gemini papers\", \"search with gemini\", or wants AI-powered literature discovery beyond arXiv/Semantic Scholar indexes.",
-                "path": "skills/gemini-search"
               },
               {
                 "name": "grant-proposal",
@@ -8536,11 +8496,6 @@
                 "name": "paper-plan",
                 "description": "Generate a structured paper outline from review conclusions and experiment results. Use when user says \"写大纲\", \"paper outline\", \"plan the paper\", \"论文规划\", or wants to create a paper plan before writing.",
                 "path": "skills/paper-plan"
-              },
-              {
-                "name": "paper-poster",
-                "description": "DEPRECATED — superseded by /paper-poster-html. Kept only as a redirect for muscle memory; do not use for new posters.",
-                "path": "skills/paper-poster"
               },
               {
                 "name": "paper-poster-html",
@@ -8773,11 +8728,6 @@
                   "path": "skills/auto-review-loop-llm"
                 },
                 {
-                  "name": "auto-review-loop-minimax",
-                  "description": "Autonomous multi-round research review loop using MiniMax API. Use when you want to use MiniMax instead of Codex MCP for external review. Trigger with \"auto review loop minimax\" or \"minimax review\".",
-                  "path": "skills/auto-review-loop-minimax"
-                },
-                {
                   "name": "citation-audit",
                   "description": "Zero-context verification that every bibliographic entry in the paper is real, correctly attributed, and used in a context the cited paper actually supports — catching hallucinated authors, wrong years, fabricated venues, version mismatches, and wrong-context citations. Use when user says \"审查引用\", \"check citations\", \"citation audit\", \"verify references\", \"引用核对\", or before submission to ensure bibliography integrity.",
                   "path": "skills/citation-audit"
@@ -8861,11 +8811,6 @@
                   "name": "formula-derivation",
                   "description": "Structures and derives research formulas when the user wants to 推导公式, build a theory line, organize assumptions, turn scattered equations into a coherent derivation, or rewrite theory notes into a paper-ready formula document. Use when the derivation target is not yet fully fixed, the main object still needs to be chosen, or the user needs a coherent derivation package rather than a finished theorem proof.",
                   "path": "skills/formula-derivation"
-                },
-                {
-                  "name": "gemini-search",
-                  "description": "Search research papers via Gemini for broad literature discovery. Use when user says \"gemini search\", \"gemini papers\", \"search with gemini\", or wants AI-powered literature discovery beyond arXiv/Semantic Scholar indexes.",
-                  "path": "skills/gemini-search"
                 },
                 {
                   "name": "grant-proposal",
@@ -8986,11 +8931,6 @@
                   "name": "paper-plan",
                   "description": "Generate a structured paper outline from review conclusions and experiment results. Use when user says \"写大纲\", \"paper outline\", \"plan the paper\", \"论文规划\", or wants to create a paper plan before writing.",
                   "path": "skills/paper-plan"
-                },
-                {
-                  "name": "paper-poster",
-                  "description": "DEPRECATED — superseded by /paper-poster-html. Kept only as a redirect for muscle memory; do not use for new posters.",
-                  "path": "skills/paper-poster"
                 },
                 {
                   "name": "paper-poster-html",
@@ -9268,11 +9208,6 @@
                     "path": "skills/skills-codex/auto-review-loop-llm"
                   },
                   {
-                    "name": "auto-review-loop-minimax",
-                    "description": "Autonomous multi-round research review loop using MiniMax API. Use when you want to use MiniMax instead of Codex MCP for external review. Trigger with \"auto review loop minimax\" or \"minimax review\".",
-                    "path": "skills/skills-codex/auto-review-loop-minimax"
-                  },
-                  {
                     "name": "citation-audit",
                     "description": "Zero-context verification that every bibliographic entry in the paper is real, correctly attributed, and used in a context the cited paper actually supports — catching hallucinated authors, wrong years, fabricated venues, version mismatches, and wrong-context citations. Use when user says \"审查引用\", \"check citations\", \"citation audit\", \"verify references\", \"引用核对\", or before submission to ensure bibliography integrity.",
                     "path": "skills/skills-codex/citation-audit"
@@ -9356,11 +9291,6 @@
                     "name": "formula-derivation",
                     "description": "Structures and derives research formulas when the user wants to 推导公式, build a theory line, organize assumptions, turn scattered equations into a coherent derivation, or rewrite theory notes into a paper-ready formula document. Use when the derivation target is not yet fully fixed, the main object still needs to be chosen, or the user needs a coherent derivation package rather than a finished theorem proof.",
                     "path": "skills/skills-codex/formula-derivation"
-                  },
-                  {
-                    "name": "gemini-search",
-                    "description": "Search research papers via Gemini for broad literature discovery. Use when user says \"gemini search\", \"gemini papers\", \"search with gemini\", or wants AI-powered literature discovery beyond arXiv/Semantic Scholar indexes.",
-                    "path": "skills/skills-codex/gemini-search"
                   },
                   {
                     "name": "grant-proposal",
@@ -9481,11 +9411,6 @@
                     "name": "paper-plan",
                     "description": "Generate a structured paper outline from review conclusions and experiment results. Use when user says \\\"写大纲\\\", \\\"paper outline\\\", \\\"plan the paper\\\", \\\"论文规划\\\", or wants to create a paper plan before writing.",
                     "path": "skills/skills-codex/paper-plan"
-                  },
-                  {
-                    "name": "paper-poster",
-                    "description": "DEPRECATED — superseded by /paper-poster-html. Kept only as a redirect for muscle memory; do not use for new posters.",
-                    "path": "skills/skills-codex/paper-poster"
                   },
                   {
                     "name": "paper-poster-html",
@@ -9710,11 +9635,6 @@
                     "path": "skills/auto-review-loop-llm"
                   },
                   {
-                    "name": "auto-review-loop-minimax",
-                    "description": "Autonomous multi-round research review loop using MiniMax API. Use when you want to use MiniMax instead of Codex MCP for external review. Trigger with \"auto review loop minimax\" or \"minimax review\".",
-                    "path": "skills/auto-review-loop-minimax"
-                  },
-                  {
                     "name": "citation-audit",
                     "description": "Zero-context verification that every bibliographic entry in the paper is real, correctly attributed, and used in a context the cited paper actually supports — catching hallucinated authors, wrong years, fabricated venues, version mismatches, and wrong-context citations. Use when user says \"审查引用\", \"check citations\", \"citation audit\", \"verify references\", \"引用核对\", or before submission to ensure bibliography integrity.",
                     "path": "skills/citation-audit"
@@ -9798,11 +9718,6 @@
                     "name": "formula-derivation",
                     "description": "Structures and derives research formulas when the user wants to 推导公式, build a theory line, organize assumptions, turn scattered equations into a coherent derivation, or rewrite theory notes into a paper-ready formula document. Use when the derivation target is not yet fully fixed, the main object still needs to be chosen, or the user needs a coherent derivation package rather than a finished theorem proof.",
                     "path": "skills/formula-derivation"
-                  },
-                  {
-                    "name": "gemini-search",
-                    "description": "Search research papers via Gemini for broad literature discovery. Use when user says \"gemini search\", \"gemini papers\", \"search with gemini\", or wants AI-powered literature discovery beyond arXiv/Semantic Scholar indexes.",
-                    "path": "skills/gemini-search"
                   },
                   {
                     "name": "grant-proposal",
@@ -9923,11 +9838,6 @@
                     "name": "paper-plan",
                     "description": "Generate a structured paper outline from review conclusions and experiment results. Use when user says \"写大纲\", \"paper outline\", \"plan the paper\", \"论文规划\", or wants to create a paper plan before writing.",
                     "path": "skills/paper-plan"
-                  },
-                  {
-                    "name": "paper-poster",
-                    "description": "DEPRECATED — superseded by /paper-poster-html. Kept only as a redirect for muscle memory; do not use for new posters.",
-                    "path": "skills/paper-poster"
                   },
                   {
                     "name": "paper-poster-html",
@@ -10120,10 +10030,10 @@
           ],
           "repository": "wanshuiyin/Auto-claude-code-research-in-sleep",
           "license": "MIT",
-          "sha": "8233d9718d90f6a6a72c8e73a8776973c4fed56a",
-          "digest": "1f3e41a9b90cb4b7920d866f2d923f6a362668f3ce4036b8f8cce126a852052d",
-          "artifactHash": "23cca159f16bf4eb88e4d1f8b1c695780288d9ce44bcd9cf2a421271058c5e49",
-          "distributionVersion": "0.1.28",
+          "sha": "b714554a638e76a2c7eec8017adcfb0007e0f7b0",
+          "digest": "81473182d4cd1aba6480ee55cdc333c2a82b5957e96e8dd13988df3932c6e0da",
+          "artifactHash": "0d60751facc6d5bbf93afdb1619bf3970969687025e7de3727d8d0b7cd377c5d",
+          "distributionVersion": "0.1.29",
           "packagePath": "p/984b00ea",
           "genericSkillName": "aris-suite",
           "genericSkillPath": "p/984b00ea",
@@ -10183,7 +10093,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "39421435c36503548a75f08ebe713312fa633d3c",
+            "commit": "17e05325f1bfad449cc7812e1fe4e592b6bd1086",
             "path": "p/984b00ea"
           }
         }
@@ -14832,7 +14742,7 @@
           ],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "39421435c36503548a75f08ebe713312fa633d3c",
+            "commit": "17e05325f1bfad449cc7812e1fe4e592b6bd1086",
             "path": "p/33cb358c"
           }
         }
@@ -14927,7 +14837,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "39421435c36503548a75f08ebe713312fa633d3c",
+            "commit": "17e05325f1bfad449cc7812e1fe4e592b6bd1086",
             "path": "p/bd3aad02"
           }
         }
@@ -15055,7 +14965,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "39421435c36503548a75f08ebe713312fa633d3c",
+            "commit": "17e05325f1bfad449cc7812e1fe4e592b6bd1086",
             "path": "p/506547a8"
           }
         }
