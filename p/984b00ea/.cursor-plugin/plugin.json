@@ -1,6 +1,6 @@
 {
   "name": "aris",
-  "version": "0.1.28",
+  "version": "0.1.29",
   "description": "ARIS 文献、实验、论文写作与跨模型评审套件。",
   "author": {
     "name": "Veiluna"
@@ -16,7 +16,6 @@
     "././upstream/skills/auto-paper-improvement-loop",
     "././upstream/skills/auto-review-loop",
     "././upstream/skills/auto-review-loop-llm",
-    "././upstream/skills/auto-review-loop-minimax",
     "././upstream/skills/citation-audit",
     "././upstream/skills/citation-crosscheck",
     "././upstream/skills/claims-drafting",
@@ -34,7 +33,6 @@
     "././upstream/skills/figure-spec",
     "././upstream/skills/firecrawl-search",
     "././upstream/skills/formula-derivation",
-    "././upstream/skills/gemini-search",
     "././upstream/skills/grant-proposal",
     "././upstream/skills/idea-creator",
     "././upstream/skills/idea-discovery",
@@ -59,7 +57,6 @@
     "././upstream/skills/paper-illustration",
     "././upstream/skills/paper-illustration-image2",
     "././upstream/skills/paper-plan",
-    "././upstream/skills/paper-poster",
     "././upstream/skills/paper-poster-html",
     "././upstream/skills/paper-slides",
     "././upstream/skills/paper-talk",

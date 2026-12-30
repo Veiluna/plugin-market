@@ -1,6 +1,6 @@
 {
   "name": "aris",
-  "version": "0.1.28",
+  "version": "0.1.29",
   "description": "ARIS 文献、实验、论文写作与跨模型评审套件。",
   "author": {
     "name": "Veiluna"
@@ -16,7 +16,6 @@
     "././upstream/skills/skills-codex/auto-paper-improvement-loop",
     "././upstream/skills/skills-codex/auto-review-loop",
     "././upstream/skills/skills-codex/auto-review-loop-llm",
-    "././upstream/skills/skills-codex/auto-review-loop-minimax",
     "././upstream/skills/skills-codex/citation-audit",
     "././upstream/skills/skills-codex/citation-crosscheck",
     "././upstream/skills/skills-codex/claims-drafting",
@@ -34,7 +33,6 @@
     "././upstream/skills/skills-codex/figure-spec",
     "././upstream/skills/skills-codex/firecrawl-search",
     "././upstream/skills/skills-codex/formula-derivation",
-    "././upstream/skills/skills-codex/gemini-search",
     "././upstream/skills/skills-codex/grant-proposal",
     "././upstream/skills/skills-codex/idea-creator",
     "././upstream/skills/skills-codex/idea-discovery",
@@ -59,7 +57,6 @@
     "././upstream/skills/skills-codex/paper-illustration",
     "././upstream/skills/skills-codex/paper-illustration-image2",
     "././upstream/skills/skills-codex/paper-plan",
-    "././upstream/skills/skills-codex/paper-poster",
     "././upstream/skills/skills-codex/paper-poster-html",
     "././upstream/skills/skills-codex/paper-slides",
     "././upstream/skills/skills-codex/paper-talk",
