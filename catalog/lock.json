@@ -5510,7 +5510,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "a8141f0f1fd52eaa8708fd344f0dd8f84903b3e2",
+            "commit": "b5f68420db5bc3599d4fe73b8174d93183fc7f8b",
             "path": "p/8d81cc53"
           }
         }
@@ -6190,7 +6190,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "a8141f0f1fd52eaa8708fd344f0dd8f84903b3e2",
+            "commit": "b5f68420db5bc3599d4fe73b8174d93183fc7f8b",
             "path": "p/801a4087"
           }
         }
@@ -6199,7 +6199,7 @@
     "ars-claude": {
       "repository": "Imbad0202/academic-research-skills",
       "branch": "main",
-      "sha": "16a97a3686cf2d780b42b60efed1b8bf515d669a",
+      "sha": "d67623af8e83e8dec448c2be21e94bbbc1a42e9a",
       "definitionDigest": "91f00348f68d64428c5352f4a341d5a080ed29496d637351b1d07ff085d80b7b",
       "packages": [
         {
@@ -6404,10 +6404,10 @@
           "repository": "Imbad0202/academic-research-skills",
           "family": "academic-research-skills",
           "license": "CC-BY-NC-4.0",
-          "sha": "16a97a3686cf2d780b42b60efed1b8bf515d669a",
-          "digest": "8cb197ed96b5a51fb1bb230e36f4642e99d152cf6084fc5a254658118e6fd38e",
-          "artifactHash": "7f0f8718fc240c2b01f81dee64fb86c69a35b0ce8f729438b802643c64b6cc8f",
-          "distributionVersion": "0.1.86",
+          "sha": "d67623af8e83e8dec448c2be21e94bbbc1a42e9a",
+          "digest": "52ea39907a5771bf12ed8b5680a4f8c84d5c3c147e65828773dd80263ecdcd88",
+          "artifactHash": "8b16bdd5ca0ad190d978ce2115bd245ea1ee477a71ad355916d8c0dcd8f8718c",
+          "distributionVersion": "0.1.87",
           "packagePath": "p/c0a5016e",
           "genericSkillName": "ars-claude-suite",
           "genericSkillPath": "p/c0a5016e",
@@ -6472,7 +6472,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "a8141f0f1fd52eaa8708fd344f0dd8f84903b3e2",
+            "commit": "b5f68420db5bc3599d4fe73b8174d93183fc7f8b",
             "path": "p/c0a5016e"
           }
         }
@@ -6577,7 +6577,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "a8141f0f1fd52eaa8708fd344f0dd8f84903b3e2",
+            "commit": "b5f68420db5bc3599d4fe73b8174d93183fc7f8b",
             "path": "p/8eb5d130"
           }
         }
@@ -6802,7 +6802,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "a8141f0f1fd52eaa8708fd344f0dd8f84903b3e2",
+            "commit": "b5f68420db5bc3599d4fe73b8174d93183fc7f8b",
             "path": "p/cb0ad27a"
           }
         }
@@ -7052,7 +7052,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "a8141f0f1fd52eaa8708fd344f0dd8f84903b3e2",
+            "commit": "b5f68420db5bc3599d4fe73b8174d93183fc7f8b",
             "path": "p/446dd741"
           }
         }
@@ -7234,7 +7234,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "a8141f0f1fd52eaa8708fd344f0dd8f84903b3e2",
+            "commit": "b5f68420db5bc3599d4fe73b8174d93183fc7f8b",
             "path": "p/cdf7f8f8"
           }
         }
@@ -7331,7 +7331,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "a8141f0f1fd52eaa8708fd344f0dd8f84903b3e2",
+            "commit": "b5f68420db5bc3599d4fe73b8174d93183fc7f8b",
             "path": "p/adc452eb"
           }
         }
@@ -10093,7 +10093,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "a8141f0f1fd52eaa8708fd344f0dd8f84903b3e2",
+            "commit": "b5f68420db5bc3599d4fe73b8174d93183fc7f8b",
             "path": "p/984b00ea"
           }
         }
@@ -14742,7 +14742,7 @@
           ],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "a8141f0f1fd52eaa8708fd344f0dd8f84903b3e2",
+            "commit": "b5f68420db5bc3599d4fe73b8174d93183fc7f8b",
             "path": "p/33cb358c"
           }
         }
@@ -14837,7 +14837,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "a8141f0f1fd52eaa8708fd344f0dd8f84903b3e2",
+            "commit": "b5f68420db5bc3599d4fe73b8174d93183fc7f8b",
             "path": "p/bd3aad02"
           }
         }
@@ -14965,7 +14965,7 @@
           "knownIssues": [],
           "distribution": {
             "repository": "Veiluna/plugin-market",
-            "commit": "a8141f0f1fd52eaa8708fd344f0dd8f84903b3e2",
+            "commit": "b5f68420db5bc3599d4fe73b8174d93183fc7f8b",
             "path": "p/506547a8"
           }
         }
