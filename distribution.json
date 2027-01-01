@@ -19,9 +19,9 @@
     {
       "id": "ars-claude",
       "path": "p/c0a5016e",
-      "version": "0.1.87",
-      "upstreamCommit": "d67623af8e83e8dec448c2be21e94bbbc1a42e9a",
-      "artifactHash": "8b16bdd5ca0ad190d978ce2115bd245ea1ee477a71ad355916d8c0dcd8f8718c"
+      "version": "0.1.88",
+      "upstreamCommit": "bc1c115a3d2852bf2edd57628625a420eb7eab71",
+      "artifactHash": "c5929a9328494c22b97834615cb9bce5d24d4f20bedad1b56f58d3ca9d6fb9aa"
     },
     {
       "id": "codex-autoresearch",
