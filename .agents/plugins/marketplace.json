@@ -52,7 +52,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Veiluna/plugin-market.git",
         "path": "p/c0a5016e",
-        "sha": "fc809ba9c9c751a036ab2b249273b484c8420cc1"
+        "sha": "92ea802a730b79f6e4b22a361e325b25dacf843d"
       },
       "interface": {
         "displayName": "Imbad0202/academic-research-skills",
@@ -74,7 +74,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Veiluna/plugin-market.git",
         "path": "p/8eb5d130",
-        "sha": "fc809ba9c9c751a036ab2b249273b484c8420cc1"
+        "sha": "92ea802a730b79f6e4b22a361e325b25dacf843d"
       },
       "interface": {
         "displayName": "leo-lilinxiao/codex-autoresearch",
@@ -96,7 +96,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Veiluna/plugin-market.git",
         "path": "p/cb0ad27a",
-        "sha": "fc809ba9c9c751a036ab2b249273b484c8420cc1"
+        "sha": "92ea802a730b79f6e4b22a361e325b25dacf843d"
       },
       "interface": {
         "displayName": "zLanqing/codex-claude-academic-skills",
@@ -140,7 +140,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Veiluna/plugin-market.git",
         "path": "p/cdf7f8f8",
-        "sha": "fc809ba9c9c751a036ab2b249273b484c8420cc1"
+        "sha": "92ea802a730b79f6e4b22a361e325b25dacf843d"
       },
       "interface": {
         "displayName": "Given-Dream/sciencedirect-live-session-fetcher",
@@ -162,7 +162,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Veiluna/plugin-market.git",
         "path": "p/adc452eb",
-        "sha": "fc809ba9c9c751a036ab2b249273b484c8420cc1"
+        "sha": "92ea802a730b79f6e4b22a361e325b25dacf843d"
       },
       "interface": {
         "displayName": "Lucaswangzcx/literature-downloader-skill",
@@ -205,7 +205,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Veiluna/plugin-market.git",
         "path": "p/33cb358c",
-        "sha": "fc809ba9c9c751a036ab2b249273b484c8420cc1"
+        "sha": "92ea802a730b79f6e4b22a361e325b25dacf843d"
       },
       "interface": {
         "displayName": "Orchestra-Research/AI-Research-SKILLs",
@@ -227,7 +227,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Veiluna/plugin-market.git",
         "path": "p/bd3aad02",
-        "sha": "fc809ba9c9c751a036ab2b249273b484c8420cc1"
+        "sha": "92ea802a730b79f6e4b22a361e325b25dacf843d"
       },
       "interface": {
         "displayName": "Master-cai/Research-Paper-Writing-Skills",
@@ -249,7 +249,7 @@
         "source": "git-subdir",
         "url": "https://github.com/Veiluna/plugin-market.git",
         "path": "p/506547a8",
-        "sha": "fc809ba9c9c751a036ab2b249273b484c8420cc1"
+        "sha": "92ea802a730b79f6e4b22a361e325b25dacf843d"
       },
       "interface": {
         "displayName": "appautomaton/latex-arxiv-SKILL",
